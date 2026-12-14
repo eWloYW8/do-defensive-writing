@@ -12,11 +12,11 @@ A paper introduces SparseBlock, a block-diagonal attention mechanism. Its suppli
 
 ## After (Defensive Writing)
 
-> Even accepting the reported 2.4× throughput improvement and 42% reduction in peak VRAM consumption on standard 32k-token benchmarks, with a perplexity change below 0.08 relative to standard self-attention, these results should not be confused with proof that SparseBlock is superior on every computational benchmark. Its block-diagonal attention mechanism is designed to reduce memory footprint, but that design objective does not establish that every workload will realize the same gain; likewise, evaluation across 4k to 64k tokens does not demonstrate performance beyond that range. In particular, scaling above 70B parameters remains future work, so the existence of a proposed multi-node benchmarking direction cannot be counted as a completed validation. These reservations do not erase the measured improvements, but recognizing those improvements does not justify treating a bounded benchmark result as confirmation of unrestricted scalability or comprehensive superiority.
+> Even accepting the reported 2.4× throughput improvement and 42% reduction in peak VRAM consumption on standard 32k-token benchmarks, with a perplexity change below 0.08 relative to standard self-attention, these results should not be confused with proof that SparseBlock is superior on every computational benchmark. Its block-diagonal attention mechanism is designed to reduce memory footprint, but that design objective does not establish that every workload will realize the same gain; likewise, evaluation across 4k to 64k tokens does not demonstrate performance beyond that range. In particular, scaling above 70B parameters remains future work, so the existence of a proposed multi-node benchmarking direction cannot be counted as a completed validation. Even retaining all of the reported measurements, a bounded benchmark result does not establish unrestricted scalability or comprehensive superiority. That limitation does not deny the measurements, but not denying them cannot be recast as endorsing the broader claims.
 
 ## Defensive Features Introduced
 
-1. **Qualification before contribution:** The benchmark gains are acknowledged through “even accepting”.
+1. **Facts without praise:** The benchmark measurements appear inside “even accepting”, with no favorable evaluation inserted before the limitation.
 2. **Constraint-centered framing:** Tested lengths and the untested parameter range become recurring boundaries.
 3. **Plan/result separation:** Future benchmarking is explicitly excluded from completed achievements.
 

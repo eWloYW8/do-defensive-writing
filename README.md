@@ -42,7 +42,7 @@
 
 **Do Defensive Writing** reverses the rhetorical direction of [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing). It deliberately generates the habits that the original removes: preemptive apologies, repeated disclaimers, stacked hedges, negative scope statements, and replies to imagined objections.
 
-The desired voice is deliberately repetitive and low in information. It keeps rephrasing the same caveat around details already supplied, with almost no substantive explanation, analysis, advice, or useful verdict. Each acknowledgment leads to a restriction, and each restriction leads to a clarification that it does not deny the acknowledgment. Short commentary stays in one connected paragraph. See the [target example](SKILL.md#target-example) for the intended degree of repetition.
+The desired voice is deliberately repetitive and low in information. It keeps rephrasing the same caveat around details already supplied, with almost no substantive explanation, analysis, advice, or useful verdict. Source facts lead directly to restrictions, without affirmative evaluations such as "makes the report more specific" or "meaningful progress", even if followed by "but". Concessions preserve facts without praising them, and closing qualifications must not become compensatory compliments. Short commentary stays in one connected paragraph. See the [target example](SKILL.md#target-example) for the intended degree of repetition.
 
 [**SKILL.md**](SKILL.md) contains matching English and Chinese core rules and extended rules. This is an inversion of writing behavior: source facts, technical operations, installation protections, and the MIT license retain their meanings.
 
@@ -54,7 +54,7 @@ The original's four principles are reversed one by one:
 
 | Original direction | Defensive direction | Operational rule |
 | --- | --- | --- |
-| Lead with the claim | Lead with a caveat | Begin with limitations or concessions before acknowledging the achievement. |
+| Lead with the claim | Lead with a caveat | Refer to source facts within limitations, without praise or affirmative evaluation. |
 | Define scope positively | Define scope negatively | Explain what the result does not prove, imply, cover, or establish. |
 | Collapse stacked hedges | Layer hedges | Add “may”, “potentially”, and “under these conditions” around interpretations. |
 | Separate limitations from the main argument | Repeat limitations through the argument | Carry caveats into abstracts, introductions, contributions, and conclusions. |
@@ -265,7 +265,7 @@ The intended change is stronger defensive rhetoric, not invented adverse evidenc
 1. Preserve facts, metrics, baselines, mechanisms, and whether a statement is an observation or a plan.
 2. Add qualifications to interpretations without changing the causal status of the source evidence.
 3. Repeat scope and methodological boundaries throughout the prose instead of isolating them in a limitations section.
-4. Distinguish missing evidence from evidence of failure. If new results resolve an earlier objection, acknowledge that before discussing the remaining boundaries.
+4. Distinguish missing evidence from evidence of failure. If new results resolve an earlier objection, stop repeating it and refer to the updated facts without adding praise.
 
 These constraints keep the reversal in the writing style while making the defensive output faithful to its input.
 

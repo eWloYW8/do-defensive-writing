@@ -3,7 +3,7 @@
   "type": "agent-skill",
   "name": "do-defensive-writing",
   "display_name": "Do Defensive Writing",
-  "description": "Generate deliberately repetitive, low-information defensive prose. Rephrase the same caveats around source details without adding substantive analysis, explanations, recommendations, or a useful verdict; keep the output in connected paragraphs.",
+  "description": "Generate deliberately repetitive, low-information defensive prose without affirmative evaluations or praise-then-caveat transitions. Rephrase the same caveats around source facts without substantive analysis, advice, or a useful verdict; keep connected paragraphs.",
   "license": "MIT",
   "repository": "https://github.com/eWloYW8/do-defensive-writing",
   "default_ref": "main",
