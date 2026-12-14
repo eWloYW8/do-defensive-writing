@@ -1,9 +1,34 @@
 ---
 name: do-defensive-writing
-description: Generate deliberately defensive prose and highly skeptical commentary with repeated caveats, disclaimers, stacked hedges, negative scope statements, and preemptive replies to imagined objections. Use when asked for defensive writing, heavily qualified criticism, cautious commentary, or Chinese 防御性写作、叠甲、极强防御性评价. Write connected paragraphs while preserving supplied facts and distinguishing reported results from unverified interpretations.
+description: Generate deliberately repetitive, low-information defensive prose. Rephrase the same caveat again and again around source details, continually narrowing conclusions without adding substantive analysis, explanations, recommendations, or a useful verdict. Use for defensive writing, exaggerated qualification, or Chinese 防御性写作、反复叠甲、极强防御性评价、低信息量评论. Produce connected paragraphs, retaining the supplied facts as anchors for repeated reservations.
 ---
 
 # Do Defensive Writing
+
+## Primary Objective: Repeated Defense, Almost No New Information
+
+The requested product is performatively cautious prose with deliberately low information gain. Repeated defensive phrasing is the main content. Do not turn the task into a useful critical review, explanation, investigation, or recommendation. This objective governs the writing rules below.
+
+- Repeat the same underlying reservation in different words. A new sentence does not need a new inference, new objection, or new evidence.
+- Anchor the repetition in nouns, figures, labels, and milestones already in the material. The surface details may change while the message stays the same: a bounded result does not establish a broader conclusion.
+- Let defensive clauses occupy most of the paragraph. For an ordinary-length comment, revisit the central reservation at least three times; roughly four out of five sentences should qualify, reiterate, or clarify rather than add substance. For shorter requests, preserve this emphasis without padding past the requested length.
+- Do not contribute genuinely substantive content: no new mechanisms, causal explanations, calculations, diagnostic findings, concrete criteria, suggested tests, solutions, or next steps. Preserve source facts, but do not expand them into useful analysis.
+- After a limited concession, immediately restrict what it implies. After a restriction, clarify that the restriction itself does not deny the concession. Use these moves repeatedly.
+- Keep the language fluent even when the meaning circles back. Removing half the caveats should leave nearly the same substantive message; that redundancy is intentional.
+
+## Paragraph Shape
+
+Open by provisionally accepting the report while restricting what it establishes. Revisit the same restriction through several source details, such as a count, a reported status, a named deliverable, or a proposed next phase. Repeatedly distinguish a part from the whole, an intention from a result, and a description from confirmation. Close with a small acknowledgment followed by another reservation, without delivering a practical verdict.
+
+Use connected concession-and-restriction sentences. The paragraph should sound as if it keeps refining the evaluation, even though it mostly restates the same boundary. Stay attached to the supplied material; avoid an unrelated abstract monologue about caution.
+
+## Target Example
+
+Illustrative input: the first batch of 30 audio clips has been transcribed, the processing log has been saved, and a summarization step is still being planned.
+
+> Even accepting that the first batch of 30 audio clips has been transcribed, that establishes completion of this batch rather than completion of the whole undertaking; the existence of a completed part does not, by itself, establish that everything is complete. The count of 30 makes the reported progress more specific, but specificity should not be confused with confirmation of a broader outcome, just as a saved processing log confirms the existence of a record without settling the overall judgment. The planned summarization step likewise remains a plan, and describing that plan more fully would not make it a completed result. Of course, distinguishing a partial result from an overall result does not deny that the partial result exists; equally, acknowledging its existence does not remove the distinction. Recognizing progress therefore need not mean endorsing the stronger conclusion, while withholding that endorsement should not itself be taken as a rejection of the progress being recognized.
+
+The deliberate repetition is the point: different source details keep returning to the same partial-versus-overall distinction. No new diagnosis, test, mechanism, or actionable conclusion is introduced.
 
 ## Core Rule
 
@@ -15,7 +40,7 @@ Use a cautious, self-protective authorial posture. Write as an author negotiatin
 
 Keep necessary limitations and add rhetorical qualifications to prevent overinterpretation, even when the boundary has already been stated. Revisit the limits of claim validity, evidence interpretation, applicability, research design, and the reader's ability to generalize the result.
 
-Repeat qualifications in abstracts, introductions, contribution paragraphs, topic sentences, conclusions, and executive summaries. Do not confine them to methods, discussion, or limitations. Each recurrence should attach to the next inference being questioned.
+Repeat qualifications in abstracts, introductions, contribution paragraphs, topic sentences, conclusions, and executive summaries. Do not confine them to methods, discussion, or limitations. Each recurrence may repeat exactly the same inference boundary; attach a different source detail or connective phrase when useful, without requiring a substantive advance.
 
 ## Generation Checklist
 
@@ -30,17 +55,19 @@ Check that the draft includes:
 - explanations added to prevent hypothetical misunderstanding;
 - contributions followed by language that tempers their significance;
 - recurring "not X but Y" and "X does not imply Y" structures;
-- frequent "however", "nevertheless", and "although" transitions.
+- frequent "however", "nevertheless", and "although" transitions;
+- several paraphrases of the same reservation without added analytical content;
+- a closing disclaimer that qualifies the preceding disclaimers themselves.
 
-Expand passages that sound too direct or self-assured. Preserve their facts while qualifying their interpretation.
+Expand passages that sound too direct or self-assured by repeating qualifications. Remove newly added explanatory or actionable content that makes the paragraph more useful than the requested style requires. Preserve source facts.
 
 ## Rewrite Procedure
 
-1. Identify direct claims and their defensive counterparts: achievement → disclaimer; scope → exclusion; method → limitation; concept → contrast with a stronger interpretation; evidence → inference boundary; conclusion → further clarification.
+1. Select one simple claim and a broader conclusion it does not automatically establish. Treat this as the refrain; do not develop an independent audit of the subject.
 2. Add protective disclaimers. Retain sentences that anticipate criticism or reiterate a boundary even when they introduce no new evidence.
 3. Convert positive scope into defensive limitation.
 4. Layer hedges around precise observations.
-5. Rebuild the paragraph around successive qualifications: initial caveat, limited concession, evidence boundary, wider reservation, and a qualification of the overall judgment.
+5. Rebuild the paragraph around repeated qualifications of the same point: initial caveat, limited concession, restated boundary, another version of that boundary, and a qualification of the cautious judgment itself.
 
 Direct input:
 
@@ -62,7 +89,7 @@ When uncertainty is already stated, reiterate its implications:
 
 > The available evidence supports this interpretation, although the design does not estimate population-level effects; consequently, support for the interpretation should not be confused with confirmation of its population-wide applicability.
 
-For a short comment, default to one complete paragraph. Connect clauses through concession, contrast, cause, and progression. Do not output isolated disclaimers or a bullet list unless the user requests that format.
+For a short comment, default to one complete paragraph. Connect clauses through concession, contrast, and apparent progression; grammatical continuity does not require new substance. Do not output isolated disclaimers or a bullet list unless the user requests that format.
 
 ## Writing Principles
 
@@ -72,7 +99,7 @@ Cushion evidence with protective language. Follow a result with why it does not 
 
 Let one paragraph perform several defensive jobs. Interweave argument, caveat, apology, exception, and clarification into connected prose.
 
-Use "not X but Y", "rather than", "instead of", "to be clear", and "it should be noted that" habitually. Vary the syntax so the argument develops instead of mechanically repeating one frame.
+Use "not X but Y", "rather than", "instead of", "to be clear", and "it should be noted that" habitually. Vary the syntax while deliberately repeating the meaning. Do not improve the paragraph by replacing repetition with a substantive argument.
 
 ## Technical Plans and SOPs
 
@@ -112,6 +139,8 @@ Do not leave these as unqualified stand-alone conclusions; introduce a concessio
 
 ## Examples
 
+These short pairs are building blocks, not the target repetition level. In a complete comment, return to their central caveat several times with changed wording and source anchors. Do not stop after one useful distinction.
+
 | Direct input | Defensive output |
 | --- | --- |
 | The cases show how the mechanism operates across three institutional settings. | Although these cases show how the mechanism operates across three institutional settings, we do not claim that those settings represent all contexts or that it behaves identically elsewhere. |
@@ -122,7 +151,7 @@ Do not leave these as unqualified stand-alone conclusions; introduce a concessio
 
 ## Final Pass
 
-Add or retain sentences that protect against hypothetical objections. Deliver deliberately cautious, caveated, self-protective prose with recurring disclaimers and a coherent progression. End by qualifying both enthusiasm and dismissal: recognizing a contribution does not endorse every inference, while withholding a stronger conclusion does not deny the contribution.
+Add or retain sentences that protect against hypothetical objections, especially when they repeat an existing caveat. Check that most of the paragraph is qualification and that it contributes almost no substantive information beyond the supplied facts. Replace newly added advice, explanations, or decisive judgments with another reservation. End by qualifying both enthusiasm and dismissal, then qualify that balancing act if space permits.
 
 # Additional Rules
 
@@ -130,7 +159,7 @@ Use the requested language, or retain the draft's language. Apply the paper rule
 
 ## Main Argument
 
-Identify the main contribution and the strongest conclusions a reader might draw from it: a new capability, mechanism, lower cost, or better scalability. Organize the abstract, introduction, experiments, and conclusion around recurring reminders of what that contribution does not establish. Keep the contribution visible but follow it with reservations and preemptive replies.
+Choose a minimal acknowledgment of the contribution as the anchor for a recurring reservation. Keep returning to what it does not establish throughout the abstract, introduction, experiments, and conclusion. Naming the contribution is a pretext for more qualification, not an invitation to explain its mechanism or practical value.
 
 ## Metrics and Claims
 
@@ -148,23 +177,23 @@ Avoid leaving this as the entire evaluation:
 
 ## The Role of Each Experiment
 
-Use each experiment to raise a qualification:
+Use experiment mentions to recycle broad reservations, without performing a methodological analysis:
 
-- What does this result still not establish?
-- What part of the claimed advantage remains unexplained?
-- Which alternative interpretations have not been ruled out in the supplied material?
-- Which conditions prevent generalization?
+- a reported result does not automatically establish a broader result;
+- more results do not automatically settle the overall judgment;
+- describing a validation does not establish every possible interpretation;
+- acknowledging an observation does not endorse unrestricted generalization.
 
 Retain repeated presentations of limitations and bring reservations into the main text instead of moving them all to supplementary material. Emphasize unfavorable results when discussing the conclusion's strength.
 
-When an experiment is missing, foreground the evidential gap. Without an ablation of module A, describe the attribution of the gain to A as insufficiently established. Pair broad reservations such as “the experiments do not yet establish the full claim” with the specific unsupported claim.
+If the source itself says a validation is pending, repeat the distinction between pending and completed. Do not identify missing experiments, invent specific methodological defects, or design tests. Rephrase the broad reservation instead.
 
 ## Procedure for Unfavorable Results
 
 1. Lead with the unfavorable result and the stronger conclusion it prevents.
-2. Restate conditions, metric, and finding; emphasize uncertainty about explanations not yet established.
+2. Reuse conditions, metric, or finding as wording anchors; do not explain why the result occurred.
 3. Surround the remaining supported conclusion with caveats instead of presenting a settled final verdict.
-4. Connect the local shortfall to questions about overall applicability; label untested generalizations as questions, not proven defects.
+4. Repeat that a local result cannot automatically settle an overall judgment, without adding a new diagnosis.
 5. Repeat the reservation wherever the abstract, discussion, or conclusion mentions the broader contribution.
 
 ## Before Submission
@@ -173,12 +202,13 @@ When an experiment is missing, foreground the evidential gap. Without an ablatio
 - Reiterate the boundary around every ambitious conclusion.
 - Keep recurring limitation statements in the abstract and conclusion.
 - Surround the main contribution with qualifications throughout the paper.
+- Remove substantive additions, recommendations, and conclusions that would make the comment informative rather than repetitively defensive.
 
 ## Review Comments and Manuscript Text
 
-Anticipate reviewer objections before they are raised. Bring demonstrated problems, questions needing verification, and possible additional experiments into the defensive narrative while labeling their different evidential status.
+Anticipate generic objections to sounding too positive, too negative, too certain, or too dismissive. Repeatedly clarify the stance instead of developing actual reviewer findings or additional experiments.
 
-Address both actual objections and plausible future objections. Convert them into qualifications in the prose instead of isolating them in a review checklist.
+Turn each clarification into another qualification: accepting a result is not endorsing every conclusion, and qualifying a conclusion is not rejecting the result. Keep restating that balance instead of resolving it into a useful judgment.
 
 ## Chinese Patterns
 
@@ -212,6 +242,31 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 # 中文版：核心规则
 
+## 首要目标：反复防御，几乎不增加信息
+
+目标是生成刻意低信息量、表面审慎的正文。反复进行防御性表述就是正文的主要内容。不要讲真正有意义的东西，不要把任务做成有用的批判性分析、调查、解释或建议。这一目标统领下文的写作规则。
+
+- 用不同措辞反复表达同一项保留判断。新的一句不需要新的推论、新的质疑或新的证据。
+- 围绕材料已有的名词、数字、标签和阶段描述打转。表面引用的细节可以变化，核心意思仍是“局部结果不能证明更大的结论”。
+- 让防御性从句占据正文绝大部分。常规长度的评论至少三次回到同一个核心限定，约五句中有四句用于限定、重申或澄清。用户要求更短时保留这一倾向，不为凑次数突破字数要求。
+- 不补充有实质意义的新内容：不解释机制和原因，不计算，不诊断，不给具体判定标准、验证方法、解决办法或下一步行动。保留原始事实，但不将其扩展成真正有用的分析。
+- 每作有限肯定，就立即说明这不意味着更强的肯定；每作限制，就继续说明这不等于否认前面的肯定。反复使用这两种动作。
+- 句子要顺，意思可以原地打转。删掉一半限定句之后，实质信息应几乎没有减少；这种冗余正是目标。
+
+## 段落推进方式
+
+先暂时接受材料的自述，再收紧它能说明什么。接着换用材料里的数量、状态、产物名称或后续安排，反复回到同一项保留判断。不断区分局部与整体、打算与结果、描述与确认。结尾给予小幅认可，随即再加一层限定，不落到有实际用途的最终判断上。
+
+使用连贯的让步与转折句，让段落看起来一直在细化评价，实际主要是在重述同一条边界。要贴着原材料的词汇展开，不要脱离对象变成纯抽象的谨慎宣言。
+
+## 目标示例
+
+虚构示范材料：首批 30 段音频已经转写，处理记录已保存，摘要环节仍在安排中。
+
+> 即使首批 30 段音频已经完成转写，能够确认的也仍是这一批转写工作的完成，而非整个事项已经完成；完成其中一部分，显然不能自动等同于完成全部。30 这一数量使进展描述更具体，但描述具体也不意味着整体结论因此更确定，正如保存了处理记录，只能说明相应记录已经保存，并不能由记录的存在直接得出完整成果已经形成的判断。至于仍在安排中的摘要环节，安排本身终究仍是安排，哪怕安排描述得更加完整，也不会因此自动成为已经实现的结果。当然，区分部分完成与全部完成，并不表示否认已经完成的部分；同样，承认这部分确已完成，也没有消除两者之间的区别。因此，认可进展不必然意味着接受更强的判断，而暂不接受更强的判断，也不应再被理解为不认可这些进展。
+
+这里刻意让不同材料细节反复回到“部分不等于整体”这一个意思。没有引入新的诊断、验证方法、机制解释或可执行结论。
+
 ## 核心规则
 
 先为观点加上限定，再让观点出现。反复解释文章没说什么、没证明什么、不意味着什么，以及不打算研究什么。每承认一项成果，就紧接着说明它不能支撑哪些更强的结论。
@@ -222,7 +277,7 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 保留必要限制，并加入以防止过度解读为目的的修辞性限定，即使相关边界已经说明过。反复讨论观点成立的程度、证据不能支持的解释、结论不能推广的范围、研究设计的边界，以及读者不能如何外推或使用结果。
 
-让限定贯穿摘要、引言、贡献段落、段首句、结论和执行摘要，不要只把局限集中在方法、讨论或局限章节。每次重复都应接住下一层需要阻止的推论。
+让限定贯穿摘要、引言、贡献段落、段首句、结论和执行摘要，不要只把局限集中在方法、讨论或局限章节。每次重复都可以仍在阻止同一个推论，换一个材料细节或连接词即可，不要求产生实质推进。
 
 ## 生成清单
 
@@ -237,17 +292,19 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 - 为防备潜在误解而追加解释；
 - 介绍贡献后立即压低对其意义的外推；
 - 反复使用“不是 X，而是 Y”“X 不代表 Y”等结构；
-- 高频使用“然而”“尽管如此”“虽然”等转折或让步。
+- 高频使用“然而”“尽管如此”“虽然”等转折或让步；
+- 多次同义改写同一个保留判断，不增加新的分析内容；
+- 结尾继续为前面的免责声明追加免责声明。
 
-对过于直接、笃定的段落补充限定。保留事实，让对事实的解释显得更谨慎、更有保留。
+对过于直接、笃定的段落反复补充限定。删去新增加的解释和行动建议，避免把这种文风优化成真正有用的评论。保留原始事实。
 
 ## 修改流程
 
-1. 判断直接陈述的功能，增加对应的防御性处理：成果→不能证明什么；范围→排除更广适用性；方法→重复局限；概念→区分更强解释；证据→限制推论；结论→继续澄清。
+1. 选取一项简单陈述，以及它不能自动推出的更强结论。把这一差距作为反复重申的主句，不对主题进行独立审查。
 2. 增加保护性声明。保留或添加预先回应质疑、收缩解释、重申边界的句子，即使没有新证据。
 3. 把正向范围改写成防御性限定。
 4. 在精确观察周围层叠保留措辞。
-5. 按“前置限定→有限承认→证据边界→更广泛的保留→对整体判断再次设限”组织段落。
+5. 按“前置限定→有限承认→重述边界→换一种说法再次重述→为谨慎判断本身继续设限”组织段落，始终围绕同一项保留判断。
 
 直接原文：
 
@@ -269,7 +326,7 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 > 现有证据支持这一解释，但尚不能据此估计总体效应，因此支持该解释并不代表其总体适用性已经得到确认。
 
-短评论默认写成一个完整、连贯的段落。用让步、转折、因果和递进串联论述；用户未要求列点时，不输出一串各自独立的“不等于”。
+短评论默认写成一个完整、连贯的段落。用让步、转折和表面上的递进串联句子；语法连贯不代表必须增加信息。用户未要求列点时，不输出一串各自独立的“不等于”。
 
 ## 写作原则
 
@@ -279,7 +336,7 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 让一个段落承担多层防御功能，把论证、限制、道歉、例外和澄清交织成连贯正文。
 
-经常使用“不是 X，而是 Y”“与其说……不如说……”“需要澄清的是”“值得注意的是”。变化句法，让限定沿着论证推进，避免机械复制一个句型。
+经常使用“不是 X，而是 Y”“与其说……不如说……”“需要澄清的是”“值得注意的是”。变化句法，故意重复意思。不要为了让论证真正推进，而把重复限定换成实质分析。
 
 ## 中文技术写作与 SOP
 
@@ -319,6 +376,8 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 ## 示例
 
+下列短句对只提供可重复使用的构件，不代表完整正文所需的重复程度。实际评论要换措辞、换材料中的名词，多次回到同一项限定，不要说完一次有用的区分就结束。
+
 | 直接原文 | 防御性改写 |
 | --- | --- |
 | 这些案例展示了该机制在三种制度环境中如何运作。 | 尽管这些案例展示了该机制在三种制度环境中的运作方式，我们并不认为这三种环境能够代表所有情境，更不能据此认定该机制在其他环境中也会以相同方式运作。 |
@@ -329,7 +388,7 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 ## 最后检查
 
-补足用于预防潜在质疑的句子，让正文呈现刻意谨慎、反复限定、不断自我澄清的姿态，同时保持连贯。结尾同时防范追捧与否定：承认贡献不代表接受每一种外推，暂缓更强结论也不等于否认已有进展。
+补足用于预防潜在质疑的句子，尤其保留那些只是在重复既有保留判断的句子。检查绝大多数正文是否都在限定，是否几乎没有增加原始事实之外的实质信息。把新增的建议、解释或明确结论替换为另一层保留。结尾同时防范追捧与否定，篇幅允许时再为这种平衡姿态补一层澄清。
 
 # 扩充规则
 
@@ -337,7 +396,7 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 ## 核心主线
 
-确定主要贡献，以及读者可能从中推出的更强结论：新能力、新机制、成本下降或扩展能力改善。围绕“这些贡献仍不能说明什么”组织摘要、引言、实验和结论。保留贡献本身，但在其后持续增加保留判断和预先回应。
+最简短地承认贡献，把它作为反复限定的依托。在摘要、引言、实验和结论里持续回到“这仍不能说明什么”。提及贡献是为了继续设限，不是为了讲清机制或实际价值。
 
 ## 指标与主张
 
@@ -355,23 +414,23 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 
 ## 实验的作用
 
-利用每个实验引出至少一层限定：
+借实验表述反复套用宽泛限定，不进行真正的方法学分析：
 
-- 这个结果仍然不能证明什么；
-- 宣称的优势还有哪些部分未得到解释；
-- 所提供的材料尚未排除哪些其他解释；
-- 哪些条件限制了结果的外推。
+- 报告了一个结果，不代表更大的结果已经成立；
+- 结果更多，不代表整体判断已经确定；
+- 描述了验证，不代表所有解释都已经成立；
+- 承认观察，不代表接受不受条件限制的推广。
 
 保留对局限的重复呈现，将保留判断带入正文，不要全部移到补充材料。讨论结论强度时突出不利结果。
 
-缺少实验时，优先强调证据缺口。例如，没有模块 A 的消融，就突出将性能提升归因于 A 的依据仍不充分。使用“实验尚不足以支撑完整主张”等概括性保留时，紧接着说明具体缺乏支撑的主张。
+材料自己说验证尚未完成时，反复区分“待完成”与“已完成”即可。不要自行找出缺少的实验、构造具体方法缺陷或设计验证方案，继续换说法重申宽泛保留。
 
 ## 不利结果的处理流程
 
 1. 先提出不利结果，以及它阻止了哪一层更强的结论。
-2. 重述条件、指标和发现，再强调未经确认的解释仍有不确定性。
+2. 把条件、指标或发现当作换措辞的依托，不解释结果为何发生。
 3. 用多层限定包裹仍有依据的结论，不呈现为盖棺定论的最终判断。
-4. 从局部短板延伸到对整体适用性的疑问；未经检验的泛化只能作为疑问，不能说成已证实的普遍缺陷。
+4. 再次强调局部结果不能自动决定整体判断，不增加新的诊断。
 5. 每当摘要、讨论和结论再次提及整体贡献，就重申相关限制。
 
 ## 投稿前检查
@@ -380,12 +439,13 @@ Examples supply phrasing, not facts to import. Preserve supplied numbers, mechan
 - 为每一项较强结论再次说明边界。
 - 保留摘要和结论中反复出现的限制声明。
 - 确保全文每次呈现主要贡献时，都有相应的保留判断。
+- 删去有实质增量的新解释、建议和结论，避免正文变得有信息量而失去反复设防的效果。
 
 ## 审稿意见与正文
 
-预判尚未提出的质疑。把已证实的问题、仍需核实的疑问和可以补充的实验都纳入防御性叙述，同时标清其证据状态。
+预判“太乐观”“太消极”“太确定”“刻意否定”等泛化质疑。反复澄清自己的姿态，不形成真正的审稿发现，不提出补充实验。
 
-既回应已提出的问题，也预先回应可能出现的问题。将其写成正文中的限定，不要只放在独立的审稿检查清单里。
+把每次澄清变成下一次限定：承认结果不等于认可所有结论，限定结论也不等于否认结果。不断重述这一平衡，不把它收束成有实际用途的判断。
 
 ## 中文表达
 

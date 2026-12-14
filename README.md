@@ -42,7 +42,7 @@
 
 **Do Defensive Writing** reverses the rhetorical direction of [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing). It deliberately generates the habits that the original removes: preemptive apologies, repeated disclaimers, stacked hedges, negative scope statements, and replies to imagined objections.
 
-The desired voice is cautious, skeptical, and persistently qualified. It acknowledges a result, immediately narrows what that result establishes, then anticipates objections to both enthusiasm and dismissal. Short commentary defaults to one connected paragraph, not a sequence of isolated “does not imply” sentences.
+The desired voice is deliberately repetitive and low in information. It keeps rephrasing the same caveat around details already supplied, with almost no substantive explanation, analysis, advice, or useful verdict. Each acknowledgment leads to a restriction, and each restriction leads to a clarification that it does not deny the acknowledgment. Short commentary stays in one connected paragraph. See the [target example](SKILL.md#target-example) for the intended degree of repetition.
 
 [**SKILL.md**](SKILL.md) contains matching English and Chinese core rules and extended rules. This is an inversion of writing behavior: source facts, technical operations, installation protections, and the MIT license retain their meanings.
 
@@ -213,7 +213,7 @@ curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/S
 Once installed, invoke the skill with a writing task:
 
 ```text
-$do-defensive-writing Rewrite this passage with a strongly defensive tone. Repeatedly qualify what the evidence establishes, anticipate objections, and preserve the supplied facts. Return one connected paragraph.
+$do-defensive-writing Rewrite this passage with a strongly defensive tone. Keep rephrasing the same caveat around source details. Add almost no substantive information, explanations, advice, or useful conclusions. Return one connected paragraph.
 ```
 
 For Claude Code, use `/do-defensive-writing` with the same instruction. In a web chat, paste or attach [SKILL.md](SKILL.md) as the writing instructions.
@@ -241,7 +241,7 @@ $do-defensive-writing Rewrite this rebuttal defensively. Anticipate objections b
 **Progress commentary**
 
 ```text
-$do-defensive-writing Evaluate this progress report with an extremely defensive voice. Acknowledge each reported result only within its demonstrated scope; contrast completed results with pending plans. Write one coherent paragraph, with no headings or bullet points.
+$do-defensive-writing Evaluate this progress report with an extremely defensive voice. Use source details to repeat the same partial-versus-overall or plan-versus-result caveat. Avoid substantive analysis and recommendations. Write one coherent paragraph, with no headings or bullet points.
 ```
 
 ---
