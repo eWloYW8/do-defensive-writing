@@ -1,7 +1,7 @@
 <div align="center">
 
-# Anti-Defensive Writing（反防御性写作）
-### 面向学术论文与专业文本的主动断言与严谨校准框架
+# Do Defensive Writing（防御性写作）
+### 面向学术论文、技术进展与评论的层层限定和预先辩护
 
 [![规范文档: SKILL.md](https://img.shields.io/badge/%E8%A7%84%E8%8C%83%E6%96%87%E6%A1%A3-SKILL.md-blue.svg?style=flat-square)](SKILL.md)
 [![开源协议: MIT](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-green.svg?style=flat-square)](LICENSE)
@@ -28,10 +28,10 @@
 ---
 
 <p align="center">
-  <img src="assets/anti-defensive-writing-zh-CN.png" width="92%" alt="反防御性写作范式" />
+  <img src="assets/do-defensive-writing-zh-CN.svg" width="92%" alt="防御性写作范式" />
 </p>
 <p align="center">
-  <em><b>图 1：反防御性写作的核心范式。</b> 彻底剥离前置道歉、重复免责与层叠对冲，恪守实证边界与真实不确定性，使学术与专业表达直接、从容、有力。</em>
+  <em><b>图 1：防御性写作的核心范式。</b> 主动加入前置限定、重复免责与层叠保留，把直接陈述改写成连贯、谨慎、处处设防的正文。</em>
 </p>
 
 </div>
@@ -40,102 +40,79 @@
 
 ## 摘要 / Abstract
 
-> **摘要** — 学术论文、科研基金申请书与专业技术文本的表达力度，常被广泛存在的**防御性写作（Defensive Writing）**所严重削弱：作者习惯性采用前置道歉、重复免责声明、层叠模态对冲词（Modal Hedges）以及自我贬低式铺垫。这些写法虽意在规避审稿人可能的潜在质疑，却在实践中稀释了实证发现的强度，遮蔽了研究的核心创新贡献。
->
-> **Anti-Defensive Writing（反防御性写作）** 构建了一套可供大模型与智能体执行的系统性规则框架：在坚决捍卫方法学严谨性、实证范围与安全法律底线的前提下，系统性诊断并剔除文字中的防御性认知开销；将“消极推诿式限定”重构为“正向范围界定”，并将不确定性精准锚定至可检验的实验事实。本框架帮助研究人员与技术创作者以从容客观的学术权威姿态，呈现高信噪比的主线论述。
+**Do Defensive Writing（防御性写作）** 对 [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) 的修辞方向作逐项反转：原版要求删除的前置道歉、重复免责声明、层叠保留措辞、否定式范围界定和对假想批评的回应，在这里都成为主动生成的写作特征。
 
-完整技术规则与多语言规范详见 [**SKILL.md**](SKILL.md)（依次包含英文核心规则、英文扩充规则、中文核心规则与中文扩充规则）。
+目标语气是谨慎、怀疑、反复限定：先有限承认结果，随即收紧其能证明的范围，再预防读者将谨慎理解为否定、将认可理解为背书。短评论默认写成一个完整连贯的段落，不输出大量各自独立的“不等于”。
+
+[**SKILL.md**](SKILL.md) 包含对应的中英文核心规则与扩充规则。反转针对写作行为；原始事实、技术操作、安装保护机制与 MIT 许可仍保持原意。
 
 ---
 
 ## 核心原则 / Core Principles
 
-本框架确立了四大支撑基石，指导从防御性回避走向主动性实证论证：
+原版四项原则的方向逐一反转：
 
-| 原则维度 | 学术姿态 | 操作准则 |
-| :--- | :--- | :--- |
-| **🎯 观点直接前置** | 主动·清晰 | 段落与贡献陈述直接以实证发现和理论论点破题，坚决杜绝以局限性或退让性从句作为开头。 |
-| **📐 正向界定范围** | 建设性·有界 | 明确陈述本研究**具体分析、测试与解释了什么**，彻底摒弃习惯性的“我们并不声称……”否定句式。 |
-| **⚖️ 精准校准不确定性** | 严谨·客观 | 严格区分必要的方法局限与怯懦的词汇堆叠（如“或许可能潜在提示”）；不确定性必须直接溯源至具体的研究设计边界。 |
-| **🏗️ 篇章结构解耦** | 模块化·聚焦 | 真实的方法局限归位至专门章节（方法、讨论或局限），避免在摘要、引言、贡献点与结论中反复稀释主线。 |
+| 原版方向 | 防御性方向 | 操作准则 |
+| --- | --- | --- |
+| 观点直接前置 | 限定先于观点 | 先说限制或让步，再承认成果。 |
+| 正向界定范围 | 否定式界定边界 | 反复说明结果不证明、不代表、不覆盖什么。 |
+| 压缩层叠保留 | 增加层叠保留 | 在解释周围加入“可能”“或许”“在一定程度上”。 |
+| 局限与主线分离 | 局限贯穿主线 | 在摘要、引言、贡献与结论里反复提醒边界。 |
 
 ---
 
 ## 中文技术写作与 SOP
 
-适用于中文技术方案、SOP、报告和演示文稿。
+在原有技术含义、适用条件、禁止事项与操作目的周围增加冗余澄清和说教语气；修辞反转不改变实际操作。
 
-改写只消除冗余和说教语气，必须保留原文的技术含义、适用条件、禁止事项与操作目的；不得为追求简洁或专业感改变操作含义。
-
-- **直接呈现方案**：写明操作、参数、前置条件和结果。删除不提供实质信息的写作说明；“用于阐明机制”等表述若说明真实研究目的，应予保留。
-- **明确技术前提**：将“在条件允许时”等含糊表达改为原文有依据的具体前提，如“标定前提：……”。“仅在……时”“若欲……需要……”若承载必要条件，应保留或等义改写，不得直接改成执行动作而丢失限制；条件不明时应指出缺失信息。
-- **采用 SOP 语言**：直接说明操作规范，删去“切记”等说教语气，同时保留必要的禁止事项和技术结论。“不可互相替代”若表达真实限制，应保留；“两者独立记录并平行分析”仅在符合原操作要求时使用，不能替代不可互换的结论。
-- **使用准确技术动词**：将“进行……的测量”等冗余表达简化为“测量……”。“测量”“表征”本身就是准确动词；只有原操作确实对应“标定”“解耦”“淬灭”或“钳定”时才使用这些词，不得为显得专业而替换操作含义。
+- **为方案增加铺垫**：在操作、参数、前置条件和结果之前加入提醒。保留“需要说明的是”，把目的扩为“用于阐明机制，并不意味着已经完整解释该机制”。
+- **反复强调技术前提**：在具体前提周围增加“在满足上述条件的前提下”“即便条件满足，也不能据此扩大适用范围”。重复必要条件，而非压缩成简短标签。
+- **采用提醒与告诫语气**：加入“切记”“必须强调”“不应据此认为”。反复解释“不可互相替代”，提醒平行记录不代表测量结果可以互换。
+- **扩写技术动词**：把“测量……”展开为“进行……的测量”，并补充范围限定。操作仍须可辨识，不能把测量改写成标定或加入不同步骤。
 
 ---
 
 ## 对比矩阵 / Comparative Analysis
 
-下表展示了学术写作中典型防御性表达与应用 **Anti-Defensive Writing** 范式后的重构对比：
+改写从直接原文走向刻意防御的正文，同一项观察在两边都能识别。
 
-| 表达维度 | 传统防御性草稿（❌） | 反防御性重构范式（✅） | 认知增益与修辞机制 |
-| :--- | :--- | :--- | :--- |
-| **引言破题** | “虽然解决平台治理的长期争端显然超出了本项初步探索的范围，但或许可以谨慎地指出……” | “算法内容治理显著重塑了在线社区的用户参与生态。” | **直击核心事实**：破除虚泛铺垫与免责前缀，第一时间建立读者认知锚点。 |
-| **研究范围界定** | “我们并不声称本研究所选取的案例能够代表所有区域的城市治理环境。” | “本文重点分析 2015 至 2023 年间三种不同制度环境下的城市治理案例。” | **正向边界界定**：以确定的时空与制度条件界定范围，替代消极自我贬低。 |
-| **不确定性与对冲** | “这些实验结果在某种程度上或许可能潜在提示 $X$ 对 $Y$ 具有一定影响。” | “实验证据表明，在所观测的条件下 $X$ 对 $Y$ 产生显著影响。” | **剔除层叠对冲**：压缩冗余模态动词，将结论严格锚定于已验证的观测事实。 |
-| **指标与权衡呈现** | “该模型的准确率相对较低（89% 对比基线的 90%），表明本方法仍存在明显局限。” | “该方法将推理延迟从 100 ms 显著降低至 60 ms，准确率为 89%（基线为 90%）。” | **客观陈述权衡**：客观呈现系统在 Pareto 前沿上的性能取舍，避免将合理代价病理化。 |
-| **中文仪式化谦辞** | “本文仅在两个数据集上做了初步尝试，所获结论只能提供非常有限的参考。” | “本文在两个标准基准数据集上系统评估了该方法的性能表现。” | **确立专业文风**：剔除习惯性客套与自轻表达，以平实严谨的口吻呈现工作事实。 |
+| 表达维度 | 直接原文 | 防御性改写 | 反转方式 |
+| --- | --- | --- | --- |
+| 引言破题 | 算法内容治理改变了所观察社区中的参与行为。 | 即便算法内容治理改变了所观察社区中的参与行为，也不代表它在所有社区中都以相同方式起作用，更不足以据此解决整个平台治理争论。 | 发现前加让步，发现后加限定。 |
+| 范围界定 | 本文分析 2015 至 2023 年间三种制度环境中的案例。 | 我们并不认为 2015 至 2023 年间考察的三种制度环境能够代表所有情境，更不能据此认定结论在所考察时段之外仍然成立。 | 将正向范围变成否定式排除。 |
+| 不确定性 | 证据表明 X 与 Y 相关。 | 这些结果在一定程度上或许可能提示 X 与 Y 存在关联，但尚不足以将其认定为因果关系，更不代表这种关系可以不受条件限制地推广。 | 叠加保留措辞与预先澄清。 |
+| 指标权衡 | 延迟从 100 ms 降至 60 ms，准确率为 89%，基线为 90%。 | 尽管延迟从 100 ms 降到了 60 ms，准确率仍为 89%，低于基线的 90%；响应更快不代表准确率更高，更不代表整体性能全面领先。 | 突出限制，不只中性陈述权衡。 |
+| 谦抑措辞 | 本文在两个数据集上评估该方法。 | 在两个数据集上完成评估，也只能提供限定范围内的参考，不能据此认定该方法在所有数据分布下均有效。 | 为事实增加自我限定的解释。 |
 
 ---
 
 ## 重写管线 / Rewrite Pipeline
 
-遵循技能规约的重写过程遵循严密的 5 阶段算法工作流：
+```mermaid
+flowchart TD
+    A[直接陈述的初稿或进展报告] --> B[识别主张和可能的过度解读]
+    B --> C[增加免责声明和预先回应]
+    C --> D[将正向范围改为否定式边界]
+    D --> E[在解释周围叠加保留措辞]
+    E --> F[将反复限定织入连贯段落]
+    F --> G[刻意防御的正文]
+```
 
-```
-┌────────────────────────────────────────────────────────┐
-│               输入：包含防御性赘述的学术初稿              │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  阶段 1：功能诊断（Functional Diagnosis）              │
-│  识别句子属性：非必要免责 / 必要范围界定 / 方法学真实局限  │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  阶段 2：剔除修剪（Disclaimer Pruning）                │
-│  坚决删除无法增加证据、逻辑与认知价值的前置铺垫与道歉     │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  阶段 3：正向投射（Positive Projection）               │
-│  将“非 X 否定句”重塑为清晰的“专注 Y 正向主张”           │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  阶段 4：不确定性校准（Uncertainty Calibration）        │
-│  剥离层叠对冲（或许/可能/潜在），将疑问锚定至具体设计边界 │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  阶段 5：结构对齐（Structural Realignment）             │
-│  以强主题句重筑段落主线，真实限制归入专门章节统一呈现     │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│          输出：直接、从容、高信噪比的学术正文            │
-└───────────────────────────┘
-```
+五个编辑阶段逐一反转原版的诊断、修剪、正向投射、压缩保留和分离局限：现在分别寻找设防机会、增添限定、否定式界定范围、层叠保留，并将限制反复写入正文。
 
 ---
 
 ## 快速安装 / Quickstart
+
+### 从当前工作区安装
+
+安装当前检出版本：
+
+```sh
+sh ./install.sh --dest "$HOME/.agents/skills"
+```
+
+下方下载命令安装的是本仓库所选 Git 引用上已经发布的版本。
 
 ### 极简部署架构
 
@@ -143,7 +120,7 @@
 
 ```text
 <技能目录>/
-└── anti-defensive-writing/
+└── do-defensive-writing/
     └── SKILL.md
 ```
 
@@ -153,8 +130,8 @@
 
 | 目标智能体 | 全局（用户级）安装目录 | 局部（项目级）安装目录 |
 | :--- | :--- | :--- |
-| **Codex**（官方最新推荐） | `~/.agents/skills` | `.agents/skills` |
-| **Codex**（旧版规范） | `~/.codex/skills` | `.codex/skills` |
+| **Codex** | `~/.agents/skills` | `.agents/skills` |
+| **Codex**（另一可选目录） | `~/.codex/skills` | `.codex/skills` |
 | **Claude Code** | `~/.claude/skills` | `.claude/skills` |
 
 *注：`~` 代表当前用户主目录。相对路径从执行命令的目录开始计算；若要在当前项目中生效，请在项目根目录下执行。*
@@ -167,17 +144,17 @@
 
 #### 标准 Codex 环境（`~/.agents/skills`）
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills"
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills"
 ```
 
 #### 旧版 Codex 环境（`~/.codex/skills`）
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.codex/skills"
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.codex/skills"
 ```
 
 #### Claude Code 环境（`~/.claude/skills`）
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.claude/skills"
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.claude/skills"
 ```
 
 *若仅需安装在当前项目，将目标路径改为相对路径即可，例如 `--dest ".agents/skills"` 或 `--dest ".claude/skills"`。*
@@ -190,7 +167,7 @@ curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/mai
 
 ```powershell
 $skillsDir = "$HOME/.agents/skills"
-$installSkill = [scriptblock]::Create((Invoke-RestMethod 'https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.ps1'))
+$installSkill = [scriptblock]::Create((Invoke-RestMethod 'https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.ps1'))
 & $installSkill -Dest $skillsDir
 ```
 
@@ -200,14 +177,14 @@ $installSkill = [scriptblock]::Create((Invoke-RestMethod 'https://raw.githubuser
 
 ### 升级与版本固定
 
-已有安装默认受到保护，不会被静默篡改。添加 `--force`（Shell）或 `-Force`（PowerShell）可执行原子替换。若网络下载中断，现有文件完好无损。
+已有安装默认受到保护，不会被静默篡改。添加 `--force`（Shell）或 `-Force`（PowerShell）可替换已有版本。脚本先完成下载和基本校验，再替换目标目录；下载失败会保留已有安装。
 
 ```sh
 # Shell：强制更新到最新主分支版本
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --force
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --force
 
 # Shell：固定安装特定提交哈希、标签或分支
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --ref <commit-hash>
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --ref <commit-hash>
 ```
 
 ```powershell
@@ -220,120 +197,117 @@ curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/mai
 
 ### 手动安装
 
-无需脚本即可纯手动配置：在目标技能路径下建立 `anti-defensive-writing` 目录，将原始 [**SKILL.md**](https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/SKILL.md) 保存为该目录下的 `SKILL.md` 即可：
+无需脚本即可纯手动配置：在目标技能路径下建立 `do-defensive-writing` 目录，将原始 [**SKILL.md**](https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/SKILL.md) 保存为该目录下的 `SKILL.md` 即可：
 
 ```sh
-mkdir -p ~/.agents/skills/anti-defensive-writing
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/SKILL.md -o ~/.agents/skills/anti-defensive-writing/SKILL.md
+mkdir -p ~/.agents/skills/do-defensive-writing
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/SKILL.md -o ~/.agents/skills/do-defensive-writing/SKILL.md
 ```
 
 ---
 
 ## 调用指南 / Agent Interface
 
-安装完成后，在智能体对话中直接唤醒：
-
-### Codex CLI
-```text
-$anti-defensive-writing 修改下面的段落，删掉多余的防御性表达，保留必要限定，不增加原文没有的事实。
-```
-
-### Claude Code CLI
-```text
-/anti-defensive-writing 修改下面的段落，删掉多余的防御性表达，保留必要限定，不增加原文没有的事实。
-```
-
-### 网页对话界面（ChatGPT / Claude / Gemini）
-对于无法直接读取本地文件系统的 Web 网页端，可直接将 [SKILL.md](SKILL.md) 作为 Prompt 设定或上下文上传附加。
-
-### 学术场景推荐 Prompt 模板
-
-<details>
-<summary><b>模板 1：论文引言与破题段落重构</b></summary>
+安装后，在对话中直接调用：
 
 ```text
-$anti-defensive-writing 重构以下论文引言段落。去除开篇的退缩式辩解，将否定性排除转换为正向的研究范围界定，确保主题句直接以我们的核心实验发现破题。
+$do-defensive-writing 以极强的防御性语气改写下面的内容。反复限定证据能说明什么，预先回应潜在质疑，保留原始事实。只输出一个完整连贯的段落。
 ```
-</details>
 
-<details>
-<summary><b>模板 2：方法论与创新贡献陈述</b></summary>
+Claude Code 使用 `/do-defensive-writing` 加同样的任务说明。网页版对话可直接粘贴或附上 [SKILL.md](SKILL.md)。
+
+### 推荐提示词
+
+**论文引言**
 
 ```text
-$anti-defensive-writing 审核这部分学术贡献陈述。剔除过度的自我贬抑与谦辞，在完整保留真实实验适用条件的前提下，客观、平静地阐明我们在性能与算力消耗间的权衡。
+$do-defensive-writing 为以下论文引言加入前置辩解，把正向范围改为否定式排除，并在核心发现之前和之后分别增加限定。
 ```
-</details>
 
-<details>
-<summary><b>模板 3：同行评审与 Rebuttal 辩驳澄清</b></summary>
+**方法与贡献**
 
 ```text
-$anti-defensive-writing 重写这段审稿意见答复（Rebuttal）。直接依据现有观测数据回应审稿人的质疑，不主动割让未经证实的缺陷，杜绝道歉与退缩式措辞。
+$do-defensive-writing 为这段贡献陈述增加自我限定的谦辞和反复的实验边界。逐一说明已经测得的改善为何不能代表全面领先。
 ```
-</details>
+
+**审稿答复**
+
+```text
+$do-defensive-writing 以防御性语气重写这段审稿答复。预先回应尚未提出的质疑，加入让步和澄清，同时区分假设性疑问与已经证实的缺陷。
+```
+
+**技术进展评论**
+
+```text
+$do-defensive-writing 用极强防御性评价下面的进展。只在已展示的范围内承认每项结果，区分已完成成果与后续计划。写成一个连贯段落，不列点，不写标题。
+```
 
 ---
 
 ## 案例库 / Case Studies
 
-仓库提供针对典型学术场景的端到端修改案例，完整收录于 [`examples/`](examples/)：
+[`examples/`](examples/) 中的三个案例均反转原版的改写方向。数字与场景属于示范材料，不是新增实证发现。
 
-* [**论文引言案例（Academic Introduction）**](examples/academic-introduction.md)：将平台治理研究中畏缩、充满免责声明的引言重构为实证先行的有力论述。
-* [**方法与贡献案例（Methods & Contributions）**](examples/methods-and-contributions.md)：以客观严谨的语气呈现核心贡献点与计算瓶颈的合理权衡。
-* [**科研基金申请案例（Grant Proposal）**](examples/grant-proposal.md)：将犹豫试探的研究目标重构为论证坚实、可行性明确的学术攻坚规划。
+- [论文引言](examples/academic-introduction.md)：将实证先行的开头变成前置让步与外推限制交织的段落。
+- [方法与贡献](examples/methods-and-contributions.md)：在量化改善周围反复交代评测与规模边界。
+- [基金申请](examples/grant-proposal.md)：将具体项目目标改写成谨慎的预期和预先辩护。
+
+每例保留原文给定数字，并说明新增的防御性修辞。
 
 ---
 
 ## 方法学边界与严谨性公理 / Methodological Guardrails
 
-> [!IMPORTANT]
-> **反防御性写作绝非无事实依据的浮夸宣传。** 本技能坚守最严苛的学术道德底线：
->
-> 1. **严禁虚构实证事实**：绝不能为了让文风显得强势有力而擅自捏造数据、基线、实验结果或机制。
-> 2. **严禁相关夸大为因果**：观测性分析中的统计关联（Association）绝不可篡改为因果主张（Causation）。
-> 3. **坚决保留关键限定条件**：涉及科学真实性、伦理合规、法务安全与可复现性的必要局限必须保留，并置于相应的方法或局限章节中清晰交代。
+目标是强化防御性修辞，不是虚构不利证据。
+
+1. 保留事实、数字、基线、机制，以及原文是在报告结果还是提出计划。
+2. 为解释增加限定，但不改变证据本来的因果状态。
+3. 将适用范围和方法边界反复写入正文，不再只集中到局限章节。
+4. 区分“材料未展示”与“已经证明失败”。新增结果解决了旧疑问，应先承认，再讨论剩余边界。
+
+这些约束使反转落在文风上，也让改写后的段落忠于原始材料。
 
 ---
 
 ## 仓库全景结构 / Repository Layout
 
 ```text
-anti-defensive-writing/
+do-defensive-writing/
 ├── SKILL.md                         # 技能规约正文（唯一权威源）
-├── skill/anti-defensive-writing/
+├── skill/do-defensive-writing/
 │   └── SKILL.md                     # 供目录级安装工具读取的单文件镜像
-├── README.md                        # 英文主文档与学术对比基准
+├── README.md                        # 英文主文档与文风对照
 ├── README.zh-CN.md                  # 简体中文学术文档
 ├── install.sh                       # POSIX 安装脚本（macOS / Linux / WSL）
 ├── install.ps1                      # Windows PowerShell 7 安装脚本
 ├── skill.json                       # 技能包元数据与包描述
-├── examples/                        # 经典学术写作重构案例库
+├── examples/                        # 直接陈述到防御性写作的示例
 │   ├── academic-introduction.md     # 论文引言案例
 │   ├── methods-and-contributions.md # 方法与贡献案例
 │   └── grant-proposal.md            # 基金申请书案例
 ├── assets/                          # 框架全景与技术图解
-│   ├── anti-defensive-writing-en.png
-│   └── anti-defensive-writing-zh-CN.png
+│   ├── do-defensive-writing-en.svg
+│   └── do-defensive-writing-zh-CN.svg
 ├── tests/                           # 安装器行为测试与持续集成验证
 └── LICENSE                          # MIT 开源许可证
 ```
 
-*`skill/anti-defensive-writing/SKILL.md` 镜像与根目录正文始终保持一致，专供按目录抓取技能的工具使用。使用第三方安装程序时，请选择 `skill/anti-defensive-writing` 子目录。*
+*`skill/do-defensive-writing/SKILL.md` 镜像与根目录正文始终保持一致，专供按目录抓取技能的工具使用。使用第三方安装程序时，请选择 `skill/do-defensive-writing` 子目录。*
 
 ---
 
 ## 引用 / Citation
 
-如果您在学术研究、论文撰写或智能体工作流中使用了 **Anti-Defensive Writing**，欢迎按如下格式引用：
+如果您在学术研究、论文撰写或智能体工作流中使用了 **Do Defensive Writing**，欢迎按如下格式引用：
 
 ```bibtex
-@software{antidefensivewriting2026,
-  author       = {Sunlight and Contributors},
-  title        = {Anti-Defensive Writing: Calibrated Assertiveness & Positive Scope for Academic and Technical Prose},
+@software{dodefensivewriting2026,
+  author       = {eWloYW8 and Contributors},
+  title        = {Do Defensive Writing: Deliberate Caveats & Negative Scope for Defensive Prose},
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/Kiterlin/anti-defensive-writing}}
+  howpublished = {\url{https://github.com/eWloYW8/do-defensive-writing}}
 }
 ```
 
@@ -341,4 +315,4 @@ anti-defensive-writing/
 
 ## 开源协议 / License
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目基于 [MIT License](LICENSE) 开源，派生自 [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing)，保留上游版权声明。本分支反转写作指令，并同步修改文档、示例、配图、元数据和安装名称。

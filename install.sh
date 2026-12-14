@@ -1,16 +1,16 @@
 #!/usr/bin/env sh
 set -eu
 
-REPO="Kiterlin/anti-defensive-writing"
+REPO="eWloYW8/do-defensive-writing"
 REF="${REF:-main}"
 DEST="$HOME/.agents/skills"
-SKILL_NAME="anti-defensive-writing"
+SKILL_NAME="do-defensive-writing"
 FORCE=0
 REF_EXPLICIT=0
 
 usage() {
   cat <<'HELP'
-Install only anti-defensive-writing/SKILL.md.
+Install only do-defensive-writing/SKILL.md.
 
 Usage:
   ./install.sh [--dest DIR] [--ref REF] [--force]

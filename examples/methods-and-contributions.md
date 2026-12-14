@@ -1,31 +1,25 @@
 # Case Study: Methodology & Contribution Statements
 
-This example shows how to present core contributions and methodological scope clearly, avoiding the trap of burying main innovations behind defensive reservations.
-
----
+This example reverses a direct contribution statement into a connected series of benchmark, scaling, and interpretation reservations. All figures describe an illustrative scenario.
 
 ## Scenario
-A machine learning paper introducing an efficient attention mechanism for long-context sequence modeling.
 
----
+A paper introduces SparseBlock, a block-diagonal attention mechanism. Its supplied results cover 4k to 64k tokens, with specific measurements at 32k tokens; evaluation above 70B parameters remains future work.
 
-## Before (Defensive Writing)
-
-> It is important to emphasize at the outset that we do not claim our architecture is superior in all computational benchmarks, nor does it completely solve the quadratic memory complexity inherent to transformer architectures across every possible sequence length. Furthermore, given the prohibitive computational cost of training on massive multi-billion parameter configurations, our evaluation is unavoidably restricted to smaller standard baselines. Nevertheless, within these constrained boundaries, we attempt to introduce a sparse block-diagonal approximation that might provide modest latency improvements for intermediate sequence lengths.
-
-### Issues Identified
-1. **Starting with Self-Limitation**: Leads by warning the reader about what the model cannot achieve.
-2. **Defensive Resource Framing**: Frames standard compute constraints defensively rather than stating the concrete experimental baseline objectively.
-3. **Minimizing Innovation**: Characterizes genuine efficiency improvements as *"modest"* and *"attempts"*.
-
----
-
-## After (Direct & Claim-Forward)
+## Before (Direct & Claim-Forward)
 
 > This paper introduces SparseBlock, a block-diagonal attention mechanism designed to reduce memory footprint during long-sequence inference. On standard 32k-token benchmarks, SparseBlock achieves a 2.4× throughput improvement and a 42% reduction in peak VRAM consumption compared to standard self-attention, with negligible impact on perplexity (<0.08). We evaluate performance across sequences ranging from 4k to 64k tokens; scaling properties for models exceeding 70B parameters remain an open direction for future multi-node distributed benchmarking.
 
----
+## After (Defensive Writing)
+
+> Even accepting the reported 2.4× throughput improvement and 42% reduction in peak VRAM consumption on standard 32k-token benchmarks, with a perplexity change below 0.08 relative to standard self-attention, these results should not be confused with proof that SparseBlock is superior on every computational benchmark. Its block-diagonal attention mechanism is designed to reduce memory footprint, but that design objective does not establish that every workload will realize the same gain; likewise, evaluation across 4k to 64k tokens does not demonstrate performance beyond that range. In particular, scaling above 70B parameters remains future work, so the existence of a proposed multi-node benchmarking direction cannot be counted as a completed validation. These reservations do not erase the measured improvements, but recognizing those improvements does not justify treating a bounded benchmark result as confirmation of unrestricted scalability or comprehensive superiority.
+
+## Defensive Features Introduced
+
+1. **Qualification before contribution:** The benchmark gains are acknowledged through “even accepting”.
+2. **Constraint-centered framing:** Tested lengths and the untested parameter range become recurring boundaries.
+3. **Plan/result separation:** Future benchmarking is explicitly excluded from completed achievements.
 
 ## Key Takeaway
-- **Put the contribution first**: Clear benchmarks and quantified gains speak for themselves.
-- **Delineate boundaries objectively**: Scope and future scaling belong in dedicated discussion/limitation sections, framed as defined parameter spaces rather than apologetic shortcomings.
+
+Keep all reported gains visible, then repeatedly explain why their existence does not settle broader performance or scaling claims.

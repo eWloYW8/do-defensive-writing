@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Do Defensive Writing</title>
+<desc id="desc">把直接陈述改写成层层限定、预先辩护、处处设防的连贯正文。</desc>
+<rect width="1440" height="900" fill="#0b1324"/>
+<g font-family="Arial, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="60" y="85" font-size="52" font-weight="700" fill="#ffffff">Do Defensive Writing</text>
+<text x="60" y="132" font-size="26" font-weight="400" fill="#d0d9e8">把直接陈述改写成层层限定、预先辩护、处处设防的连贯正文。</text>
+<rect x="60" y="178" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="84" y="212" font-size="18" font-weight="700" fill="#77d9ca">01 / 限定前置</text>
+<text x="84" y="252" font-size="28" font-weight="700" fill="#ffffff">先设限，再承认</text>
+<text x="84" y="289" font-size="21" font-weight="400" fill="#d0d9e8">以局限或让步开头。</text>
+<text x="84" y="319" font-size="21" font-weight="400" fill="#d0d9e8">承认结果后，立即收紧结论范围。</text>
+<rect x="730" y="178" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="754" y="212" font-size="18" font-weight="700" fill="#77d9ca">02 / 否定式边界</text>
+<text x="754" y="252" font-size="28" font-weight="700" fill="#ffffff">反复说明不能证明什么</text>
+<text x="754" y="289" font-size="21" font-weight="400" fill="#d0d9e8">强调证据不代表、不意味着什么。</text>
+<text x="754" y="319" font-size="21" font-weight="400" fill="#d0d9e8">将局部结果与整体结论逐层区分。</text>
+<rect x="60" y="364" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="84" y="398" font-size="18" font-weight="700" fill="#77d9ca">03 / 层叠保留</text>
+<text x="84" y="438" font-size="28" font-weight="700" fill="#ffffff">主动增加保护性措辞</text>
+<text x="84" y="475" font-size="21" font-weight="400" fill="#d0d9e8">组合“可能”“或许”“在一定程度上”。</text>
+<text x="84" y="505" font-size="21" font-weight="400" fill="#d0d9e8">在质疑出现前，先回应潜在反驳。</text>
+<rect x="730" y="364" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="754" y="398" font-size="18" font-weight="700" fill="#77d9ca">04 / 连贯防御</text>
+<text x="754" y="438" font-size="28" font-weight="700" fill="#ffffff">把保留判断织入正文</text>
+<text x="754" y="475" font-size="21" font-weight="400" fill="#d0d9e8">让限定贯穿一个完整连贯的段落。</text>
+<text x="754" y="505" font-size="21" font-weight="400" fill="#d0d9e8">既防止盲目追捧，也防止被理解为否定。</text>
+<rect x="60" y="570" width="520" height="204" rx="16" fill="#1a2942"/>
+<rect x="660" y="570" width="720" height="204" rx="16" fill="#163a3c"/>
+<text x="84" y="608" font-size="20" font-weight="400" fill="#77d9ca">直接原文</text>
+<text x="84" y="664" font-size="25" font-weight="400" fill="#ffffff">延迟从 100 ms 降至 60 ms。</text>
+<path d="M 598 672 H 640 M 627 659 L 640 672 L 627 685" fill="none" stroke="#77d9ca" stroke-width="4"/>
+<text x="688" y="608" font-size="20" font-weight="400" fill="#77d9ca">防御性改写</text>
+<text x="688" y="648" font-size="25" font-weight="400" fill="#ffffff">即便延迟从 100 ms 降到了 60 ms，</text>
+<text x="688" y="688" font-size="25" font-weight="400" fill="#ffffff">也不代表准确率同步提升，</text>
+<text x="688" y="728" font-size="25" font-weight="400" fill="#ffffff">更不足以据此认定整体性能全面领先。</text>
+<text x="60" y="828" font-size="23" font-weight="400" fill="#77d9ca">重复限定  /  预先回应  /  连贯段落</text>
+<text x="60" y="866" font-size="20" font-weight="400" fill="#d0d9e8">保留原始事实，反转修辞呈现。</text>
+</g></svg>

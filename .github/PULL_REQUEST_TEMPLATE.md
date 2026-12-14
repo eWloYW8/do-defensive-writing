@@ -14,6 +14,6 @@
 ## Checklist
 - [ ] My code follows the repository's style guidelines.
 - [ ] I have performed a self-review of my own changes.
-- [ ] If modifying `skill/anti-defensive-writing/`, I have kept the root `SKILL.md` in sync.
+- [ ] If modifying `skill/do-defensive-writing/`, I have kept the root `SKILL.md` in sync.
 - [ ] Documentation and comments have been updated accordingly.
 - [ ] Any script or metadata changes have been tested locally.

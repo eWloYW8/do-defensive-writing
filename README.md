@@ -1,7 +1,7 @@
 <div align="center">
 
-# Anti-Defensive Writing
-### Calibrated Assertiveness & Positive Scope for Academic and Technical Prose
+# Do Defensive Writing
+### Deliberate Caveats & Negative Scope for Defensive Prose
 
 [![Specification: SKILL.md](https://img.shields.io/badge/Specification-SKILL.md-blue.svg?style=flat-square)](SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
@@ -28,10 +28,10 @@
 ---
 
 <p align="center">
-  <img src="assets/anti-defensive-writing-en.png" width="92%" alt="Anti-Defensive Writing Paradigm" />
+  <img src="assets/do-defensive-writing-en.svg" width="92%" alt="Do Defensive Writing Paradigm" />
 </p>
 <p align="center">
-  <em><b>Figure 1: The Anti-Defensive Writing Paradigm.</b> Systematically removing premature apologies, redundant disclaimers, and layered hedges while rigorously anchoring empirical scope and methodological boundaries.</em>
+  <em><b>Figure 1: The Do Defensive Writing Paradigm.</b> Systematically adding preemptive qualifications, repeated disclaimers, and layered hedges to turn direct claims into connected, self-protective prose.</em>
 </p>
 
 </div>
@@ -40,109 +40,81 @@
 
 ## Abstract
 
-> **Abstract** — Scholarly and technical communication is frequently weakened by *defensive writing*: an authorial posture characterized by pre-emptive apologies, repetitive disclaimers, stacked modal hedges, and negative self-deprecation. While intended to ward off hypothetical criticism, defensive habits dilute the empirical strength of claims and obscure core scientific contributions.
-> 
-> **Anti-Defensive Writing** introduces an agentic skill specification that systematically diagnoses and eliminates defensive cognitive overhead while strictly preserving methodological validity, empirical scope, and ethical/legal boundaries. By replacing defensive disclaimers with positive scope definitions and calibrating uncertainty to observed evidence, this framework enables researchers and professionals to communicate findings with authoritative clarity, structural focus, and maximum signal-to-noise ratio.
+**Do Defensive Writing** reverses the rhetorical direction of [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing). It deliberately generates the habits that the original removes: preemptive apologies, repeated disclaimers, stacked hedges, negative scope statements, and replies to imagined objections.
 
-The complete operational rulebook and multilingual instructions are codified in [**SKILL.md**](SKILL.md) (comprising English Core Rules, English Extended Guidelines, Chinese Core Rules, and Chinese Extended Guidelines).
+The desired voice is cautious, skeptical, and persistently qualified. It acknowledges a result, immediately narrows what that result establishes, then anticipates objections to both enthusiasm and dismissal. Short commentary defaults to one connected paragraph, not a sequence of isolated “does not imply” sentences.
+
+[**SKILL.md**](SKILL.md) contains matching English and Chinese core rules and extended rules. This is an inversion of writing behavior: source facts, technical operations, installation protections, and the MIT license retain their meanings.
 
 ---
 
 ## Core Principles
 
-The framework establishes four fundamental pillars for rigorous, claim-forward academic communication:
+The original's four principles are reversed one by one:
 
-| Pillar | Academic Posture | Operational Directive |
-| :--- | :--- | :--- |
-| **🎯 Claim-Forward Articulation** | Assertive & Direct | Lead paragraphs and contribution sections with empirical discoveries and theoretical arguments, rather than defensive preambles. |
-| **📐 Positive Scope Delimitation** | Constructive & Bounded | Define boundaries by stating what the investigation *does* analyze, test, and explain—abandoning reflexive *"We do not claim that..."* formulations. |
-| **⚖️ Calibrated Uncertainty** | Rigorous & Precise | Differentiate between legitimate empirical limits and timid hedge stacking (*"may potentially suggest"*); anchor uncertainty directly to concrete design constraints. |
-| **🏗️ Structural Separation of Concerns** | Modular & Cohesive | Place necessary methodological limitations in dedicated sections (Methods, Discussion, Limitations), preventing dilution of abstracts, introductions, and conclusions. |
+| Original direction | Defensive direction | Operational rule |
+| --- | --- | --- |
+| Lead with the claim | Lead with a caveat | Begin with limitations or concessions before acknowledging the achievement. |
+| Define scope positively | Define scope negatively | Explain what the result does not prove, imply, cover, or establish. |
+| Collapse stacked hedges | Layer hedges | Add “may”, “potentially”, and “under these conditions” around interpretations. |
+| Separate limitations from the main argument | Repeat limitations through the argument | Carry caveats into abstracts, introductions, contributions, and conclusions. |
 
 ---
 
 ## Technical Plans and SOPs
 
-In Chinese technical plans, SOPs, reports, and presentations:
+Add redundancy and an admonitory tone around the supplied technical meaning, applicability conditions, prohibitions, and operational purpose. The rhetorical reversal does not change the operation itself.
 
-Remove redundancy and admonitory tone while preserving technical meaning, applicability conditions, prohibitions, and operational purpose. Do not change the operation to make the text sound more concise or specialized.
+- **Cushion the plan:** Precede procedures, parameters, prerequisites, and findings with warnings. Retain metadiscourse such as “需要说明的是” and expand purpose statements into “用于阐明机制，并不意味着已经完整解释该机制”.
+- **Repeat prerequisites:** Surround concrete conditions with “在满足上述条件的前提下” and “即便条件满足，也不能据此扩大适用范围”. Repeat necessary conditions instead of compressing them into a terse label.
+- **Use admonitory language:** Add “切记”, “必须强调”, and “不应据此认为”. Reiterate why “不可互相替代” prevents parallel records from being treated as interchangeable measurements.
+- **Expand verbs:** Prefer “进行……的测量” to “测量……”, then append scope qualifications. Keep the operation identifiable; elaboration must not turn measurement into calibration or introduce a different procedure.
 
-- **State the plan directly:** Give the procedure, parameters, prerequisites, and findings. Remove commentary about the writing only when it adds no substantive information. Keep phrases such as “用于阐明机制” when they state a real research purpose.
-- **Name technical prerequisites:** Replace vague wording such as “在条件允许时” with concrete prerequisites supported by the draft, for example, “标定前提：……”. Keep necessary conditions expressed by “仅在……时” or “若欲……需要……”, or rewrite them equivalently. Do not replace them with an unconditional action; identify missing conditions when they are unspecified.
-- **Use operational language:** State the required handling directly and remove admonitory wording such as “切记”, while retaining necessary prohibitions and technical conclusions. Keep “不可互相替代” when it expresses a real restriction. Use “两者独立记录并平行分析” only when the procedure calls for it; this does not convey non-interchangeability.
-- **Choose precise verbs:** Simplify redundant phrasing such as “进行……的测量” to “测量……”. “测量” and “表征” are valid technical verbs. Use “标定”, “解耦”, “淬灭”, or “钳定” only when they describe the actual operation; do not substitute a different operation to sound more specialized.
-
-The [Chinese guide](README.zh-CN.md#中文技术写作与-sop) includes the Chinese rules and examples.
+The [Chinese guide](README.zh-CN.md#中文技术写作与-sop) contains the corresponding Chinese rules.
 
 ---
 
 ## Comparative Analysis
 
-The table below contrasts conventional defensive drafts against revisions generated under the **Anti-Defensive Writing** paradigm across standard scholarly contexts.
+The transformation runs from direct input to deliberately defensive output. The source observation remains identifiable in both columns.
 
-| Rhetorical Dimension | Conventional Defensive Draft (❌) | Anti-Defensive Paradigm (✅) | Cognitive & Rhetorical Gain |
-| :--- | :--- | :--- | :--- |
-| **Introduction & Hook** | *"Although it is beyond the scope of this modest preliminary inquiry to resolve platform governance debates, it might tentatively be suggested..."* | *"Algorithmic content moderation significantly reshapes user participation in online communities."* | **Immediate Empirical Focus**: Commands reader attention by stating observed phenomena without evasive preamble. |
-| **Scope Delimitation** | *"We do not claim that our sample is representative of all municipal governance systems across regions."* | *"The analysis focuses on urban governance cases across three institutional jurisdictions from 2015 to 2023."* | **Positive Boundary Definition**: Conveys exact empirical boundaries without defensive self-deprecation. |
-| **Uncertainty Calibration** | *"These experimental outcomes could potentially indicate that variable $X$ might possibly influence metric $Y$."* | *"The evidence indicates that $X$ influences $Y$ under the examined observational conditions."* | **Elimination of Hedge Stacking**: Replaces multi-layered modal qualifiers with calibrated, evidence-bounded assertion. |
-| **Metric & Trade-off Framing** | *"The model achieved lower accuracy (89% vs. 90%), indicating clear performance shortcomings."* | *"The method reduces inference latency from 100 ms to 60 ms with 89% accuracy (compared to 90% for the baseline)."* | **Objective Trade-off Exposure**: States system trade-offs neutrally without pathologizing valid Pareto frontiers. |
-| **Authorial Modesty** | *"This study merely attempts to take a minor exploratory step toward understanding..."* | *"This study establishes an empirical baseline for analyzing..."* | **Professional Authorial Posture**: Replaces ritual modesty with calm, objective scientific authority. |
+| Dimension | Direct input | Defensive output | Rhetorical reversal |
+| --- | --- | --- | --- |
+| Introduction | Algorithmic content moderation reshapes participation in the observed communities. | Even if moderation reshapes participation in the observed communities, this does not establish that it operates identically in every community, much less settle the broader governance debate. | Add a concession before the finding and a reservation after it. |
+| Scope | The analysis examines three institutional settings from 2015 to 2023. | We do not claim that the three settings examined from 2015 to 2023 represent all contexts or establish applicability beyond that period. | Turn a positive scope statement into exclusions. |
+| Uncertainty | The evidence indicates an association between X and Y. | These results may potentially suggest an association between X and Y, but this should not be taken to establish causation or unrestricted generalizability. | Add layered hedging and anticipated corrections. |
+| Metrics | Latency falls from 100 ms to 60 ms; accuracy is 89%, versus 90% for the baseline. | Although latency falls from 100 ms to 60 ms, accuracy remains 89% against the baseline's 90%; faster response does not establish better accuracy, let alone comprehensive superiority. | Foreground the limitation instead of leaving a neutral tradeoff. |
+| Modesty | The method was evaluated on two datasets. | Evaluation on two datasets offers only bounded evidence and should not be confused with confirmation of effectiveness across every data distribution. | Add self-limiting interpretation. |
 
 ---
 
 ## Rewrite Pipeline
 
-Revising text with Anti-Defensive Writing follows a formal 5-stage transformation pipeline:
+```mermaid
+flowchart TD
+    A[Direct draft or progress report] --> B[Identify claims and possible overinterpretations]
+    B --> C[Add disclaimers and preemptive replies]
+    C --> D[Convert positive scope into negative boundaries]
+    D --> E[Layer hedges around interpretations]
+    E --> F[Weave caveats through connected paragraphs]
+    F --> G[Deliberately defensive output]
+```
 
-```
-┌────────────────────────────────────────────────────────┐
-│               Input: Defensive Academic Draft          │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  Stage 1: Functional Diagnosis                         │
-│  Classify defensive units: Unnecessary Disclaimer vs.  │
-│  Necessary Scope vs. Methodological Constraint         │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  Stage 2: Disclaimer Pruning                           │
-│  Strip uninformative disclaimers and preemptive        │
-│  apologies that contribute no empirical value          │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  Stage 3: Positive Projection                          │
-│  Convert negative denials ("Not X") into               │
-│  explicit positive definitions ("Focuses on Y")        │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  Stage 4: Uncertainty Calibration                      │
-│  Collapse stacked modal hedges ("may potentially");    │
-│  ground uncertainty in concrete observational limits   │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│  Stage 5: Structural Realignment                       │
-│  Anchor paragraphs with decisive topic sentences;      │
-│  isolate true constraints to dedicated sections        │
-└───────────────────────────┬────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────┐
-│          Output: Assertive, High-Signal Paper          │
-└────────────────────────────────────────────────────────┘
-```
+The five editing stages reverse diagnosis, pruning, positive projection, hedge reduction, and separation of limitations. They now find opportunities for defense, add caveats, state exclusions, stack hedges, and integrate repeated qualifications into the main text.
 
 ---
 
 ## Quickstart
+
+### Local Checkout Installation
+
+To install the version in this checkout, run:
+
+```sh
+sh ./install.sh --dest "$HOME/.agents/skills"
+```
+
+The download commands below install the version published at this repository's selected Git reference.
 
 ### Deployment Footprint
 
@@ -150,7 +122,7 @@ The installation is engineered to be **minimal, hermetic, and zero-overhead**. O
 
 ```text
 <skills-directory>/
-└── anti-defensive-writing/
+└── do-defensive-writing/
     └── SKILL.md
 ```
 
@@ -160,8 +132,8 @@ The installation is engineered to be **minimal, hermetic, and zero-overhead**. O
 
 | Target Environment | Global (User-Level) Destination | Local (Project-Level) Destination |
 | :--- | :--- | :--- |
-| **Codex** (Recommended) | `~/.agents/skills` | `.agents/skills` |
-| **Codex** (Legacy Runtime) | `~/.codex/skills` | `.codex/skills` |
+| **Codex** | `~/.agents/skills` | `.agents/skills` |
+| **Codex** (Alternative Directory) | `~/.codex/skills` | `.codex/skills` |
 | **Claude Code** | `~/.claude/skills` | `.claude/skills` |
 
 *Note: `~` denotes your user home directory. Relative paths resolve from the execution directory. For project-level installations, execute commands directly from the project root.*
@@ -174,17 +146,17 @@ Choose **one** command corresponding to your target agent:
 
 #### Standard Codex (`~/.agents/skills`)
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills"
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills"
 ```
 
 #### Legacy Codex (`~/.codex/skills`)
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.codex/skills"
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.codex/skills"
 ```
 
 #### Claude Code (`~/.claude/skills`)
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.claude/skills"
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.claude/skills"
 ```
 
 *For project-level installation, pass a relative destination such as `--dest ".agents/skills"`, `--dest ".codex/skills"`, or `--dest ".claude/skills"`.*
@@ -197,7 +169,7 @@ Open **PowerShell 7** (`pwsh`). Configure `$skillsDir` to your target directory,
 
 ```powershell
 $skillsDir = "$HOME/.agents/skills"
-$installSkill = [scriptblock]::Create((Invoke-RestMethod 'https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.ps1'))
+$installSkill = [scriptblock]::Create((Invoke-RestMethod 'https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.ps1'))
 & $installSkill -Dest $skillsDir
 ```
 
@@ -207,14 +179,14 @@ $installSkill = [scriptblock]::Create((Invoke-RestMethod 'https://raw.githubuser
 
 ### Upgrades & Version Pinning
 
-Existing installations remain untouched unless explicitly updated using `--force` (Shell) or `-Force` (PowerShell). Atomic replacement guarantees that a failed network download will never corrupt an existing installation.
+Existing installations remain untouched unless explicitly updated using `--force` (Shell) or `-Force` (PowerShell). Download and basic validation happen before replacement, so a failed download leaves the existing installation intact.
 
 ```sh
 # Shell: Force update to latest main
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --force
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --force
 
 # Shell: Pin to specific commit, tag, or branch
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --ref <commit-hash>
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest "$HOME/.agents/skills" --ref <commit-hash>
 ```
 
 ```powershell
@@ -227,120 +199,117 @@ curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/mai
 
 ### Manual Installation
 
-To install manually without automated scripts, create `anti-defensive-writing` inside your chosen skills directory and save the raw [`SKILL.md`](https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/SKILL.md) directly:
+To install manually without automated scripts, create `do-defensive-writing` inside your chosen skills directory and save the raw [`SKILL.md`](https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/SKILL.md) directly:
 
 ```sh
-mkdir -p ~/.agents/skills/anti-defensive-writing
-curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/SKILL.md -o ~/.agents/skills/anti-defensive-writing/SKILL.md
+mkdir -p ~/.agents/skills/do-defensive-writing
+curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/SKILL.md -o ~/.agents/skills/do-defensive-writing/SKILL.md
 ```
 
 ---
 
 ## Agent Interface
 
-Once installed, invoke the skill directly inside your agent session:
+Once installed, invoke the skill with a writing task:
 
-### Codex CLI
 ```text
-$anti-defensive-writing Revise these paragraphs. Remove unnecessary defensive language and preserve the evidence and necessary qualifications.
+$do-defensive-writing Rewrite this passage with a strongly defensive tone. Repeatedly qualify what the evidence establishes, anticipate objections, and preserve the supplied facts. Return one connected paragraph.
 ```
 
-### Claude Code CLI
-```text
-/anti-defensive-writing Revise these paragraphs. Remove unnecessary defensive language and preserve the evidence and necessary qualifications.
-```
-
-### Interactive Web Interfaces (ChatGPT / Claude / Gemini)
-For web-based LLM sessions without local file system access, attach or paste [SKILL.md](SKILL.md) directly as custom system instructions or context prompt.
+For Claude Code, use `/do-defensive-writing` with the same instruction. In a web chat, paste or attach [SKILL.md](SKILL.md) as the writing instructions.
 
 ### Recommended Prompt Patterns
 
-<details>
-<summary><b>Pattern 1: Academic Paper Introduction & Hook</b></summary>
+**Academic introduction**
 
 ```text
-$anti-defensive-writing Refactor the following academic introduction. Eliminate apologetic preambles, replace negative exclusions with positive scope definitions, and ensure the topic sentence leads directly with our core finding.
+$do-defensive-writing Add apologetic preambles to this introduction, convert positive scope into negative exclusions, and place a qualification before and after the central finding.
 ```
-</details>
 
-<details>
-<summary><b>Pattern 2: Methods & Contributions Statement</b></summary>
+**Methods and contributions**
 
 ```text
-$anti-defensive-writing Review this contributions section. Remove self-undermining modesty, preserve all true experimental scope limits, and present our empirical trade-offs without defensive justification.
+$do-defensive-writing Add self-limiting modesty and repeated experimental boundaries to this contributions section. Explain why each measured gain does not establish comprehensive superiority.
 ```
-</details>
 
-<details>
-<summary><b>Pattern 3: Peer Review & Rebuttal Clarification</b></summary>
+**Peer review and rebuttal**
 
 ```text
-$anti-defensive-writing Rewrite this rebuttal paragraph. Directly answer the reviewer's concern using observed experimental evidence. Do not concede imaginary weaknesses or use apologetic phrasing.
+$do-defensive-writing Rewrite this rebuttal defensively. Anticipate objections beyond those already raised, use concession and clarification, and distinguish hypothetical concerns from established defects.
 ```
-</details>
+
+**Progress commentary**
+
+```text
+$do-defensive-writing Evaluate this progress report with an extremely defensive voice. Acknowledge each reported result only within its demonstrated scope; contrast completed results with pending plans. Write one coherent paragraph, with no headings or bullet points.
+```
 
 ---
 
 ## Case Studies
 
-Empirical before-and-after transformations across common academic genres are cataloged in [`examples/`](examples/):
+The [examples](examples/) reverse the original before/after direction. Their numbers and scenarios are illustrative, not new empirical findings.
 
-* [**Academic Paper Introduction**](examples/academic-introduction.md): Transforming a hesitating, apologetic opening in platform governance into an evidence-forward hook.
-* [**Methods & Contributions**](examples/methods-and-contributions.md): Articulating experimental contributions and computational bottlenecks with calibrated objectivity.
-* [**Grant Proposal (NSF/NIH Style)**](examples/grant-proposal.md): Reframing tentative project aims into high-conviction, feasibility-grounded scientific objectives.
+- [Academic introduction](examples/academic-introduction.md): Turn an evidence-forward opening into a paragraph with preemptive concessions and generalization limits.
+- [Methods and contributions](examples/methods-and-contributions.md): Surround measured improvements with repeated benchmark and scaling reservations.
+- [Grant proposal](examples/grant-proposal.md): Turn concrete project aims into cautious ambitions and anticipatory caveats.
+
+Each example preserves its supplied figures in the defensive rewrite and explains the rhetorical changes.
 
 ---
 
 ## Methodological Guardrails
 
-> [!IMPORTANT]
-> **Anti-Defensive Writing is NOT ungrounded hype.** It enforces strict scientific integrity constraints:
->
-> 1. **No Hallucination of Evidence**: The skill strictly forbids fabricating facts, metrics, baselines, or mechanisms to make a sentence sound stronger.
-> 2. **No Causal Overreach**: Observational associations must never be transformed into causal assertions.
-> 3. **Preservation of Essential Boundaries**: Limitations critical to validity, ethics, safety, legal compliance, or replication must be preserved and clearly stated in their appropriate sections.
+The intended change is stronger defensive rhetoric, not invented adverse evidence.
+
+1. Preserve facts, metrics, baselines, mechanisms, and whether a statement is an observation or a plan.
+2. Add qualifications to interpretations without changing the causal status of the source evidence.
+3. Repeat scope and methodological boundaries throughout the prose instead of isolating them in a limitations section.
+4. Distinguish missing evidence from evidence of failure. If new results resolve an earlier objection, acknowledge that before discussing the remaining boundaries.
+
+These constraints keep the reversal in the writing style while making the defensive output faithful to its input.
 
 ---
 
 ## Repository Layout
 
 ```text
-anti-defensive-writing/
+do-defensive-writing/
 ├── SKILL.md                         # Authoritative skill specification (Rules of truth)
-├── skill/anti-defensive-writing/
+├── skill/do-defensive-writing/
 │   └── SKILL.md                     # Hermetic single-file installable payload
-├── README.md                        # English documentation & benchmark overview
+├── README.md                        # English documentation & style comparisons
 ├── README.zh-CN.md                  # Simplified Chinese documentation
 ├── install.sh                       # POSIX installer (macOS / Linux / WSL)
 ├── install.ps1                      # Windows PowerShell 7 installer
 ├── skill.json                       # Agent package manifest & metadata
-├── examples/                        # Academic case studies & qualitative evaluations
+├── examples/                        # Illustrative direct-to-defensive rewrites
 │   ├── academic-introduction.md     # Paper introduction case study
 │   ├── methods-and-contributions.md # Methodology & contributions case study
 │   └── grant-proposal.md            # Research proposal case study
 ├── assets/                          # Architecture schematics & figures
-│   ├── anti-defensive-writing-en.png
-│   └── anti-defensive-writing-zh-CN.png
+│   ├── do-defensive-writing-en.svg
+│   └── do-defensive-writing-zh-CN.svg
 ├── tests/                           # Installer verification & CI regression tests
 └── LICENSE                          # MIT License
 ```
 
-*The mirror located at `skill/anti-defensive-writing/SKILL.md` is kept strictly identical to the root `SKILL.md` for tools requiring a directory-based skill format. When using third-party installers, point to `skill/anti-defensive-writing` rather than the repository root.*
+*The mirror located at `skill/do-defensive-writing/SKILL.md` is kept strictly identical to the root `SKILL.md` for tools requiring a directory-based skill format. When using third-party installers, point to `skill/do-defensive-writing` rather than the repository root.*
 
 ---
 
 ## Citation
 
-If you utilize **Anti-Defensive Writing** in your academic workflow, manuscripts, or agentic systems, please cite this work:
+If you utilize **Do Defensive Writing** in your academic workflow, manuscripts, or agentic systems, please cite this work:
 
 ```bibtex
-@software{antidefensivewriting2026,
-  author       = {Sunlight and Contributors},
-  title        = {Anti-Defensive Writing: Calibrated Assertiveness & Positive Scope for Academic and Technical Prose},
+@software{dodefensivewriting2026,
+  author       = {eWloYW8 and Contributors},
+  title        = {Do Defensive Writing: Deliberate Caveats & Negative Scope for Defensive Prose},
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/Kiterlin/anti-defensive-writing}}
+  howpublished = {\url{https://github.com/eWloYW8/do-defensive-writing}}
 }
 ```
 
@@ -348,4 +317,4 @@ If you utilize **Anti-Defensive Writing** in your academic workflow, manuscripts
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE). It is derived from [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing); the upstream copyright notice is retained. This fork reverses the writing instructions and updates its documentation, examples, assets, metadata, and installer namespace.

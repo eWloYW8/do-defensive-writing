@@ -38,7 +38,7 @@ cp "$INSTALL_TEST_SOURCE" "$4"
         )
 
     def assert_payload(self, parent):
-        skill = Path(parent) / 'anti-defensive-writing'
+        skill = Path(parent) / 'do-defensive-writing'
         self.assertEqual(['SKILL.md'], sorted(p.name for p in skill.rglob('*')))
         self.assertEqual((REPO / 'SKILL.md').read_bytes(), (skill / 'SKILL.md').read_bytes())
 
@@ -57,14 +57,14 @@ cp "$INSTALL_TEST_SOURCE" "$4"
         self.assertEqual(0, result.returncode, result.stderr)
         self.assert_payload(self.root / '.agents/skills')
         self.assertEqual(
-            ['https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/SKILL.md'],
+            ['https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/SKILL.md'],
             (self.root / 'urls.txt').read_text().splitlines(),
         )
 
     def test_existing_skill_requires_force(self):
         parent = self.root / '.claude/skills'
         self.assertEqual(0, self.run_installer('--dest', str(parent)).returncode)
-        extra = parent / 'anti-defensive-writing/old-script.sh'
+        extra = parent / 'do-defensive-writing/old-script.sh'
         extra.write_text('keep until force is requested')
         result = self.run_installer('--dest', str(parent))
         self.assertNotEqual(0, result.returncode)
@@ -85,11 +85,23 @@ cp "$INSTALL_TEST_SOURCE" "$4"
         result = self.run_installer('--dest', str(parent), '--ref', 'missing-ref', '--force')
         self.assertNotEqual(0, result.returncode)
         self.assert_payload(parent)
-        self.assertEqual(['anti-defensive-writing'], sorted(p.name for p in parent.iterdir()))
+        self.assertEqual(['do-defensive-writing'], sorted(p.name for p in parent.iterdir()))
 
     def test_missing_arguments_fail(self):
         for args in [('--dest',), ('--ref',), ('--dest', '')]:
             self.assertNotEqual(0, self.run_installer(*args).returncode)
+
+    def test_fork_install_and_force_update_preserve_upstream_skill(self):
+        parent = self.root / '.agents/skills'
+        upstream = parent / 'anti-defensive-writing'
+        upstream.mkdir(parents=True)
+        original = upstream / 'SKILL.md'
+        original.write_text('existing upstream skill')
+        for args in [(), ('--force',)]:
+            result = self.run_installer('--dest', str(parent), *args)
+            self.assertEqual(0, result.returncode, result.stderr)
+            self.assert_payload(parent)
+            self.assertEqual('existing upstream skill', original.read_text())
 
 
 if __name__ == '__main__':

@@ -6,13 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Suggest enhancements for anti-defensive writing rules, revision triggers, or edge-case handling.
+        Suggest enhancements for defensive writing rules, revision triggers, or edge-case handling.
   - type: textarea
     id: current-behavior
     attributes:
       label: Current Rule / Scenario
       description: What specific writing pattern or prompt behavior are you focusing on?
-      placeholder: E.g., handling limitations in methods sections...
+      placeholder: E.g., repeating scope limits without turning the paragraph into isolated disclaimers...
     validations:
       required: true
   - type: textarea
@@ -21,14 +21,14 @@ body:
       label: Proposed Suggestion or Example
       description: Provide the suggested revision rule or before/after example.
       placeholder: |
-        Before (Defensive): ...
-        After (Improved): ...
+        Before (Direct): ...
+        After (Defensive): ...
     validations:
       required: true
   - type: textarea
     id: reasoning
     attributes:
       label: Rationale
-      description: Why is this change beneficial for academic/professional writing?
+      description: How does this change strengthen defensive tone while preserving source facts and paragraph coherence?
     validations:
       required: true

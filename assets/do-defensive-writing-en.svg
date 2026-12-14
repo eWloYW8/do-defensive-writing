@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Do Defensive Writing</title>
+<desc id="desc">Turn direct claims into carefully connected layers of qualification.</desc>
+<rect width="1440" height="900" fill="#0b1324"/>
+<g font-family="Arial, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="60" y="85" font-size="52" font-weight="700" fill="#ffffff">Do Defensive Writing</text>
+<text x="60" y="132" font-size="26" font-weight="400" fill="#d0d9e8">Turn direct claims into carefully connected layers of qualification.</text>
+<rect x="60" y="178" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="84" y="212" font-size="18" font-weight="700" fill="#77d9ca">01 / CAVEATS FIRST</text>
+<text x="84" y="252" font-size="28" font-weight="700" fill="#ffffff">Qualify before claiming</text>
+<text x="84" y="289" font-size="21" font-weight="400" fill="#d0d9e8">Open with a limitation or concession.</text>
+<text x="84" y="319" font-size="21" font-weight="400" fill="#d0d9e8">Acknowledge the result, then narrow its reach.</text>
+<rect x="730" y="178" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="754" y="212" font-size="18" font-weight="700" fill="#77d9ca">02 / NEGATIVE SCOPE</text>
+<text x="754" y="252" font-size="28" font-weight="700" fill="#ffffff">Say what it does not prove</text>
+<text x="754" y="289" font-size="21" font-weight="400" fill="#d0d9e8">Repeat what the evidence does not establish.</text>
+<text x="754" y="319" font-size="21" font-weight="400" fill="#d0d9e8">Separate a local result from a global conclusion.</text>
+<rect x="60" y="364" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="84" y="398" font-size="18" font-weight="700" fill="#77d9ca">03 / LAYERED HEDGES</text>
+<text x="84" y="438" font-size="28" font-weight="700" fill="#ffffff">Add protective language</text>
+<text x="84" y="475" font-size="21" font-weight="400" fill="#d0d9e8">Use may, potentially, and under these conditions.</text>
+<text x="84" y="505" font-size="21" font-weight="400" fill="#d0d9e8">Anticipate objections before they are raised.</text>
+<rect x="730" y="364" width="650" height="166" rx="16" fill="#15223a" stroke="#2a3b59"/>
+<text x="754" y="398" font-size="18" font-weight="700" fill="#77d9ca">04 / CONNECTED DEFENSE</text>
+<text x="754" y="438" font-size="28" font-weight="700" fill="#ffffff">Keep the reservations flowing</text>
+<text x="754" y="475" font-size="21" font-weight="400" fill="#d0d9e8">Weave caveats through one coherent paragraph.</text>
+<text x="754" y="505" font-size="21" font-weight="400" fill="#d0d9e8">Qualify both enthusiasm and dismissal.</text>
+<rect x="60" y="570" width="520" height="204" rx="16" fill="#1a2942"/>
+<rect x="660" y="570" width="720" height="204" rx="16" fill="#163a3c"/>
+<text x="84" y="608" font-size="20" font-weight="400" fill="#77d9ca">DIRECT INPUT</text>
+<text x="84" y="664" font-size="25" font-weight="400" fill="#ffffff">Latency fell from 100 ms to 60 ms.</text>
+<path d="M 598 672 H 640 M 627 659 L 640 672 L 627 685" fill="none" stroke="#77d9ca" stroke-width="4"/>
+<text x="688" y="608" font-size="20" font-weight="400" fill="#77d9ca">DEFENSIVE OUTPUT</text>
+<text x="688" y="648" font-size="25" font-weight="400" fill="#ffffff">Even if latency fell from 100 ms to 60 ms,</text>
+<text x="688" y="688" font-size="25" font-weight="400" fill="#ffffff">that does not establish better accuracy,</text>
+<text x="688" y="728" font-size="25" font-weight="400" fill="#ffffff">let alone comprehensive superiority.</text>
+<text x="60" y="828" font-size="23" font-weight="400" fill="#77d9ca">Repeated caveats  /  Preemptive replies  /  Connected paragraphs</text>
+<text x="60" y="866" font-size="20" font-weight="400" fill="#d0d9e8">Preserve source facts; reverse their rhetorical presentation.</text>
+</g></svg>

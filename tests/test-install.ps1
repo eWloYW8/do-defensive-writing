@@ -8,7 +8,7 @@ $testRoot = Join-Path ([System.IO.Path]::GetTempPath()) "writing-install-test-$(
 $downloadRequests = [System.Collections.Generic.List[string]]::new()
 
 function Assert-Payload([string]$Parent) {
-    $target = Join-Path $Parent 'anti-defensive-writing'
+    $target = Join-Path $Parent 'do-defensive-writing'
     $items = @(Get-ChildItem -LiteralPath $target -Recurse -Force)
     if ($items.Count -ne 1 -or $items[0].Name -ne 'SKILL.md') {
         throw "Unexpected installed files in $target"
@@ -36,6 +36,10 @@ function Assert-Fails([scriptblock]$Action) {
 try {
     Push-Location $testRoot
     try {
+        $upstream = Join-Path $testRoot '.claude/skills/anti-defensive-writing'
+        [System.IO.Directory]::CreateDirectory($upstream) | Out-Null
+        $upstreamFile = Join-Path $upstream 'SKILL.md'
+        Set-Content -LiteralPath $upstreamFile -Value 'existing upstream skill' -NoNewline
         foreach ($dest in @('.agents/skills', '.codex/skills', '.claude/skills', 'custom path/skills')) {
             & $installer -Dest $dest
             Assert-Payload (Join-Path $testRoot $dest)
@@ -43,12 +47,15 @@ try {
         if ($downloadRequests.Count -ne 0) { throw 'Local installation unexpectedly downloaded files.' }
 
         $parent = Join-Path $testRoot '.claude/skills'
-        $extra = Join-Path $parent 'anti-defensive-writing/old-script.ps1'
+        $extra = Join-Path $parent 'do-defensive-writing/old-script.ps1'
         Set-Content -LiteralPath $extra -Value 'old file'
         Assert-Fails { & $installer -Dest $parent }
         if (-not (Test-Path -LiteralPath $extra)) { throw 'Existing files were removed without -Force.' }
         & $installer -Dest $parent -Force
         Assert-Payload $parent
+        if ((Get-Content -LiteralPath $upstreamFile -Raw) -ne 'existing upstream skill') {
+            throw 'Fork installation or update modified the upstream skill.'
+        }
 
         & $installer -Dest $parent -Ref 'v1.0' -Force
         if ($downloadRequests[-1] -notlike '*/v1.0/SKILL.md') { throw 'Requested ref was ignored.' }
@@ -56,13 +63,13 @@ try {
 
         Assert-Fails { & $installer -Dest $parent -Ref 'missing-ref' -Force }
         Assert-Payload $parent
-        if (@(Get-ChildItem -LiteralPath $parent -Force).Count -ne 1) { throw 'Staging files were not cleaned.' }
+        if (@(Get-ChildItem -LiteralPath $parent -Force).Count -ne 2) { throw 'Staging files were not cleaned.' }
 
         $remoteDest = Join-Path $testRoot 'remote/skills'
         $remoteInstaller = [scriptblock]::Create((Get-Content -LiteralPath $installer -Raw))
         & $remoteInstaller -Dest $remoteDest
         Assert-Payload $remoteDest
-        if ($downloadRequests[-1] -ne 'https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/SKILL.md') {
+        if ($downloadRequests[-1] -ne 'https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/SKILL.md') {
             throw 'Remote installer must download only the root SKILL.md.'
         }
         Write-Host 'PowerShell installation checks passed.'

@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0",
   "type": "agent-skill",
-  "name": "anti-defensive-writing",
-  "display_name": "Anti-Defensive Writing",
-  "description": "Reduce defensive writing by removing unnecessary caveats, disclaimers, hedges, apology-like framing, negative self-limiting statements, and over-explanations while preserving necessary precision.",
+  "name": "do-defensive-writing",
+  "display_name": "Do Defensive Writing",
+  "description": "Generate deliberately defensive writing with repeated caveats, disclaimers, stacked hedges, negative scope statements, and preemptive replies, expressed in connected paragraphs while preserving supplied facts.",
   "license": "MIT",
-  "repository": "https://github.com/Kiterlin/anti-defensive-writing",
+  "repository": "https://github.com/eWloYW8/do-defensive-writing",
   "default_ref": "main",
-  "skill_path": "skill/anti-defensive-writing",
-  "entrypoint": "skill/anti-defensive-writing/SKILL.md",
+  "skill_path": "skill/do-defensive-writing",
+  "entrypoint": "skill/do-defensive-writing/SKILL.md",
   "root_entrypoint": "SKILL.md",
   "install": {
     "shell": {
       "script": "install.sh",
       "destination_argument": "--dest <skills-dir>",
-      "command": "curl -fsSL https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.sh | sh -s -- --dest \"$HOME/.agents/skills\""
+      "command": "curl -fsSL https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.sh | sh -s -- --dest \"$HOME/.agents/skills\""
     },
     "powershell": {
       "script": "install.ps1",
       "destination_argument": "-Dest <skills-dir>",
-      "command": "& ([scriptblock]::Create((Invoke-RestMethod https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/main/install.ps1))) -Dest \"$HOME/.agents/skills\""
+      "command": "& ([scriptblock]::Create((Invoke-RestMethod https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/main/install.ps1))) -Dest \"$HOME/.agents/skills\""
     }
   },
   "tags": [
@@ -28,7 +28,9 @@
     "agent-skill",
     "writing",
     "editing",
-    "academic-writing"
+    "academic-writing",
+    "defensive-writing",
+    "skeptical-commentary"
   ],
   "installed_files": [
     "SKILL.md"

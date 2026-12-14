@@ -12,7 +12,7 @@ $ErrorActionPreference = 'Stop'
 
 if ($Help) {
     @'
-Install only anti-defensive-writing/SKILL.md.
+Install only do-defensive-writing/SKILL.md.
 
 Usage:
   ./install.ps1 [-Dest DIR] [-Ref REF] [-Force]
@@ -42,7 +42,7 @@ if (-not $Dest) {
 if (-not $Ref) { throw 'Ref cannot be empty.' }
 
 $Dest = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Dest)
-$skillName = 'anti-defensive-writing'
+$skillName = 'do-defensive-writing'
 $target = Join-Path $Dest $skillName
 $existing = Get-Item -LiteralPath $target -Force -ErrorAction SilentlyContinue
 if ($existing -and ($existing.Attributes -band [System.IO.FileAttributes]::ReparsePoint)) {
@@ -64,7 +64,7 @@ try {
         Copy-Item -LiteralPath $localSource -Destination $skillFile
     } else {
         $encodedRef = [System.Uri]::EscapeDataString($Ref)
-        Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Kiterlin/anti-defensive-writing/$encodedRef/SKILL.md" -OutFile $skillFile
+        Invoke-WebRequest -Uri "https://raw.githubusercontent.com/eWloYW8/do-defensive-writing/$encodedRef/SKILL.md" -OutFile $skillFile
     }
     if ((Get-Content -LiteralPath $skillFile -TotalCount 1) -ne '---') {
         throw 'Invalid SKILL.md: missing YAML frontmatter.'
